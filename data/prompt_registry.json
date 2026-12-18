@@ -1,0 +1,573 @@
+{
+ "SauceBottlesCrateTask": {
+  "bad": [
+   "Put the red bottle away.",
+   "Crate the red BBQ bottle.",
+   "Put the barbecue condiment in the crate.",
+   "Store the red grilling sauce.",
+   "Get the red sauce into the crate.",
+   "The red bottle belongs in the crate.",
+   "Tidy up the red BBQ sauce.",
+   "Give the red bottle containing the condiment used for barbecue a place inside the wooden crate.",
+   "The wooden crate is where the red bottle of grilling sauce should end up once you have put it away.",
+   "Tidy up by taking the red barbecue condiment bottle from its current position and settling it inside the wooden crate."
+  ],
+  "good": [
+   "Pick up the red BBQ sauce bottle and place it inside the wooden crate.",
+   "Move the red BBQ sauce bottle into the wooden crate.",
+   "Lift the red BBQ sauce bottle and set it down inside the wooden crate.",
+   "Find the red BBQ sauce bottle, then put it inside the wooden crate.",
+   "Take the red BBQ sauce bottle and place it in the wooden crate.",
+   "Pick up the red BBQ sauce bottle, move it over the wooden crate, and lower it inside.",
+   "Place the red BBQ sauce bottle inside the wooden crate and release it.",
+   "Transfer the red BBQ sauce bottle from its current position into the wooden crate.",
+   "Put the red BBQ sauce bottle into the wooden crate so that the bottle is inside the crate.",
+   "Grasp the red BBQ sauce bottle, lift it, and place it inside the wooden crate."
+  ],
+  "canon": {
+   "vague": "Put the red bottle away",
+   "specific": "Pick up the red BBQ sauce bottle and place it inside the wooden crate",
+   "vague_norm": "put the red bottle away",
+   "specific_norm": "pick up the red bbq sauce bottle and place it inside the wooden crate"
+  },
+  "norm": {
+   "put the red bottle away": {
+    "group": "bad",
+    "idx": 0,
+    "flat": 0
+   },
+   "crate the red bbq bottle": {
+    "group": "bad",
+    "idx": 1,
+    "flat": 1
+   },
+   "put the barbecue condiment in the crate": {
+    "group": "bad",
+    "idx": 2,
+    "flat": 2
+   },
+   "store the red grilling sauce": {
+    "group": "bad",
+    "idx": 3,
+    "flat": 3
+   },
+   "get the red sauce into the crate": {
+    "group": "bad",
+    "idx": 4,
+    "flat": 4
+   },
+   "the red bottle belongs in the crate": {
+    "group": "bad",
+    "idx": 5,
+    "flat": 5
+   },
+   "tidy up the red bbq sauce": {
+    "group": "bad",
+    "idx": 6,
+    "flat": 6
+   },
+   "give the red bottle containing the condiment used for barbecue a place inside the wooden crate": {
+    "group": "bad",
+    "idx": 7,
+    "flat": 7
+   },
+   "the wooden crate is where the red bottle of grilling sauce should end up once you have put it away": {
+    "group": "bad",
+    "idx": 8,
+    "flat": 8
+   },
+   "tidy up by taking the red barbecue condiment bottle from its current position and settling it inside the wooden crate": {
+    "group": "bad",
+    "idx": 9,
+    "flat": 9
+   },
+   "pick up the red bbq sauce bottle and place it inside the wooden crate": {
+    "group": "good",
+    "idx": 0,
+    "flat": 10
+   },
+   "move the red bbq sauce bottle into the wooden crate": {
+    "group": "good",
+    "idx": 1,
+    "flat": 11
+   },
+   "lift the red bbq sauce bottle and set it down inside the wooden crate": {
+    "group": "good",
+    "idx": 2,
+    "flat": 12
+   },
+   "find the red bbq sauce bottle, then put it inside the wooden crate": {
+    "group": "good",
+    "idx": 3,
+    "flat": 13
+   },
+   "take the red bbq sauce bottle and place it in the wooden crate": {
+    "group": "good",
+    "idx": 4,
+    "flat": 14
+   },
+   "pick up the red bbq sauce bottle, move it over the wooden crate, and lower it inside": {
+    "group": "good",
+    "idx": 5,
+    "flat": 15
+   },
+   "place the red bbq sauce bottle inside the wooden crate and release it": {
+    "group": "good",
+    "idx": 6,
+    "flat": 16
+   },
+   "transfer the red bbq sauce bottle from its current position into the wooden crate": {
+    "group": "good",
+    "idx": 7,
+    "flat": 17
+   },
+   "put the red bbq sauce bottle into the wooden crate so that the bottle is inside the crate": {
+    "group": "good",
+    "idx": 8,
+    "flat": 18
+   },
+   "grasp the red bbq sauce bottle, lift it, and place it inside the wooden crate": {
+    "group": "good",
+    "idx": 9,
+    "flat": 19
+   }
+  }
+ },
+ "MustardInRightBinTask": {
+  "bad": [
+   "Put the mustard away.",
+   "Use the right bin for mustard.",
+   "Mustard goes in the right bin.",
+   "Put the yellow condiment in the right bin.",
+   "Move the mustard to the right.",
+   "Store the mustard in the right receptacle.",
+   "Put the hot-dog condiment in the right bin.",
+   "The bin on the right is where the bottle of tangy yellow condiment should end up after you put it away.",
+   "Give the bottle containing the mustard-seed condiment a place inside the bin located on the right side.",
+   "Tidy up by relocating the bottle of yellow sandwich condiment from its current position to the inside of the right-hand bin."
+  ],
+  "good": [
+   "Pick up the mustard bottle and place it inside the bin on the right.",
+   "Move the mustard bottle into the right-hand bin.",
+   "Lift the mustard bottle and set it down inside the bin on the right.",
+   "Find the mustard bottle, then put it inside the right-hand bin.",
+   "Take the mustard bottle and place it in the bin on the right side.",
+   "Pick up the mustard bottle, move it over the right-hand bin, and lower it inside.",
+   "Place the mustard bottle inside the right-hand bin and release it.",
+   "Transfer the mustard bottle from its current position into the bin on the right.",
+   "Put the mustard bottle into the right-hand bin so that the bottle is inside the bin.",
+   "Grasp the mustard bottle, lift it, and place it inside the bin on the right.",
+   "Pick up the mustard bottle and place it in the bin on the right side"
+  ],
+  "canon": {
+   "vague": "Use the right bin for mustard",
+   "specific": "Pick up the mustard bottle and place it in the bin on the right side",
+   "vague_norm": "use the right bin for mustard",
+   "specific_norm": "pick up the mustard bottle and place it in the bin on the right side"
+  },
+  "norm": {
+   "put the mustard away": {
+    "group": "bad",
+    "idx": 0,
+    "flat": 20
+   },
+   "use the right bin for mustard": {
+    "group": "bad",
+    "idx": 1,
+    "flat": 21
+   },
+   "mustard goes in the right bin": {
+    "group": "bad",
+    "idx": 2,
+    "flat": 22
+   },
+   "put the yellow condiment in the right bin": {
+    "group": "bad",
+    "idx": 3,
+    "flat": 23
+   },
+   "move the mustard to the right": {
+    "group": "bad",
+    "idx": 4,
+    "flat": 24
+   },
+   "store the mustard in the right receptacle": {
+    "group": "bad",
+    "idx": 5,
+    "flat": 25
+   },
+   "put the hot-dog condiment in the right bin": {
+    "group": "bad",
+    "idx": 6,
+    "flat": 26
+   },
+   "the bin on the right is where the bottle of tangy yellow condiment should end up after you put it away": {
+    "group": "bad",
+    "idx": 7,
+    "flat": 27
+   },
+   "give the bottle containing the mustard-seed condiment a place inside the bin located on the right side": {
+    "group": "bad",
+    "idx": 8,
+    "flat": 28
+   },
+   "tidy up by relocating the bottle of yellow sandwich condiment from its current position to the inside of the right-hand bin": {
+    "group": "bad",
+    "idx": 9,
+    "flat": 29
+   },
+   "pick up the mustard bottle and place it inside the bin on the right": {
+    "group": "good",
+    "idx": 0,
+    "flat": 30
+   },
+   "move the mustard bottle into the right-hand bin": {
+    "group": "good",
+    "idx": 1,
+    "flat": 31
+   },
+   "lift the mustard bottle and set it down inside the bin on the right": {
+    "group": "good",
+    "idx": 2,
+    "flat": 32
+   },
+   "find the mustard bottle, then put it inside the right-hand bin": {
+    "group": "good",
+    "idx": 3,
+    "flat": 33
+   },
+   "take the mustard bottle and place it in the bin on the right side": {
+    "group": "good",
+    "idx": 4,
+    "flat": 34
+   },
+   "pick up the mustard bottle, move it over the right-hand bin, and lower it inside": {
+    "group": "good",
+    "idx": 5,
+    "flat": 35
+   },
+   "place the mustard bottle inside the right-hand bin and release it": {
+    "group": "good",
+    "idx": 6,
+    "flat": 36
+   },
+   "transfer the mustard bottle from its current position into the bin on the right": {
+    "group": "good",
+    "idx": 7,
+    "flat": 37
+   },
+   "put the mustard bottle into the right-hand bin so that the bottle is inside the bin": {
+    "group": "good",
+    "idx": 8,
+    "flat": 38
+   },
+   "grasp the mustard bottle, lift it, and place it inside the bin on the right": {
+    "group": "good",
+    "idx": 9,
+    "flat": 39
+   },
+   "pick up the mustard bottle and place it in the bin on the right side": {
+    "group": "good",
+    "idx": 10,
+    "flat": 40
+   }
+  }
+ },
+ "LargerObjectRaisinBoxInBinTask": {
+  "bad": [
+   "Put the larger object away.",
+   "Put the bigger object in the grey bin.",
+   "Store the larger raisin box.",
+   "Put the dried-grape box in the grey bin.",
+   "The larger raisin box belongs in the grey bin.",
+   "Move the bigger raisin box into the grey receptacle.",
+   "Tidy up the larger raisin box.",
+   "Of the objects in front of you, take the larger one—the box of dried grapes—and give it a place inside the grey bin.",
+   "The grey bin is where the raisin box that exceeds the other object in size should end up once it has been put away.",
+   "Tidy up by relocating the more sizable object, which is the box containing dried-grape snacks, to the inside of the grey bin."
+  ],
+  "good": [
+   "Compare the objects, pick up the larger object—the raisin box—and place it inside the grey bin.",
+   "Move the raisin box, which is larger than the other object, into the grey bin.",
+   "Identify the larger object as the raisin box, then put it inside the grey bin.",
+   "Pick up the raisin box that is larger than the other object and set it down inside the grey bin.",
+   "Select the larger object, the raisin box, and place it in the grey bin.",
+   "Lift the larger object—the raisin box—move it over the grey bin, and lower it inside.",
+   "Place the raisin box, which is the larger object, inside the grey bin and release it.",
+   "Transfer the larger object, the raisin box, from its current position into the grey bin.",
+   "Compare the objects by size, then move the larger object—the raisin box—inside the grey bin.",
+   "Grasp the raisin box, which is larger than the other object, lift it, and place it inside the grey bin.",
+   "Compare the objects and put the larger raisin box in the grey bin"
+  ],
+  "canon": {
+   "vague": "Put the larger object away",
+   "specific": "Compare the objects and put the larger raisin box in the grey bin",
+   "vague_norm": "put the larger object away",
+   "specific_norm": "compare the objects and put the larger raisin box in the grey bin"
+  },
+  "norm": {
+   "put the larger object away": {
+    "group": "bad",
+    "idx": 0,
+    "flat": 41
+   },
+   "put the bigger object in the grey bin": {
+    "group": "bad",
+    "idx": 1,
+    "flat": 42
+   },
+   "store the larger raisin box": {
+    "group": "bad",
+    "idx": 2,
+    "flat": 43
+   },
+   "put the dried-grape box in the grey bin": {
+    "group": "bad",
+    "idx": 3,
+    "flat": 44
+   },
+   "the larger raisin box belongs in the grey bin": {
+    "group": "bad",
+    "idx": 4,
+    "flat": 45
+   },
+   "move the bigger raisin box into the grey receptacle": {
+    "group": "bad",
+    "idx": 5,
+    "flat": 46
+   },
+   "tidy up the larger raisin box": {
+    "group": "bad",
+    "idx": 6,
+    "flat": 47
+   },
+   "of the objects in front of you, take the larger one—the box of dried grapes—and give it a place inside the grey bin": {
+    "group": "bad",
+    "idx": 7,
+    "flat": 48
+   },
+   "the grey bin is where the raisin box that exceeds the other object in size should end up once it has been put away": {
+    "group": "bad",
+    "idx": 8,
+    "flat": 49
+   },
+   "tidy up by relocating the more sizable object, which is the box containing dried-grape snacks, to the inside of the grey bin": {
+    "group": "bad",
+    "idx": 9,
+    "flat": 50
+   },
+   "compare the objects, pick up the larger object—the raisin box—and place it inside the grey bin": {
+    "group": "good",
+    "idx": 0,
+    "flat": 51
+   },
+   "move the raisin box, which is larger than the other object, into the grey bin": {
+    "group": "good",
+    "idx": 1,
+    "flat": 52
+   },
+   "identify the larger object as the raisin box, then put it inside the grey bin": {
+    "group": "good",
+    "idx": 2,
+    "flat": 53
+   },
+   "pick up the raisin box that is larger than the other object and set it down inside the grey bin": {
+    "group": "good",
+    "idx": 3,
+    "flat": 54
+   },
+   "select the larger object, the raisin box, and place it in the grey bin": {
+    "group": "good",
+    "idx": 4,
+    "flat": 55
+   },
+   "lift the larger object—the raisin box—move it over the grey bin, and lower it inside": {
+    "group": "good",
+    "idx": 5,
+    "flat": 56
+   },
+   "place the raisin box, which is the larger object, inside the grey bin and release it": {
+    "group": "good",
+    "idx": 6,
+    "flat": 57
+   },
+   "transfer the larger object, the raisin box, from its current position into the grey bin": {
+    "group": "good",
+    "idx": 7,
+    "flat": 58
+   },
+   "compare the objects by size, then move the larger object—the raisin box—inside the grey bin": {
+    "group": "good",
+    "idx": 8,
+    "flat": 59
+   },
+   "grasp the raisin box, which is larger than the other object, lift it, and place it inside the grey bin": {
+    "group": "good",
+    "idx": 9,
+    "flat": 60
+   },
+   "compare the objects and put the larger raisin box in the grey bin": {
+    "group": "good",
+    "idx": 10,
+    "flat": 61
+   }
+  }
+ },
+ "BowlStackingLeftOnRightTask": {
+  "bad": [
+   "Stack the left bowl on the right bowl.",
+   "Left bowl atop right bowl.",
+   "Set the left bowl upon the right bowl.",
+   "Rest the left bowl on the right bowl.",
+   "Stack left bowl over right bowl.",
+   "Right bowl below, left bowl stacked on top.",
+   "Put the left bowl atop the right bowl.",
+   "Use the bowl on the robot's right as the base, with the bowl on the robot's left resting on top of it.",
+   "The bowl on the robot's left should end up on top of the bowl on the robot's right, forming a single stack.",
+   "Tidy up the bowls by giving the bowl on the robot's left a resting place atop the bowl on the robot's right.",
+   "Stack the left bowl on the right"
+  ],
+  "good": [
+   "Pick up the bowl on the robot's left and place it on top of the bowl on the robot's right.",
+   "Move the bowl on the robot's left onto the bowl on the robot's right to form a stack.",
+   "Lift the bowl on the robot's left and lower it onto the bowl on the robot's right.",
+   "Stack the bowl on the robot's left on top of the bowl on the robot's right, leaving the right bowl in place.",
+   "From the robot's viewpoint, pick up the left bowl and place it on top of the right bowl.",
+   "Keep the bowl on the robot's right in place, then pick up the bowl on the robot's left and stack it on the right bowl.",
+   "Pick up the robot's left bowl, move it directly above the robot's right bowl, and lower it onto the right bowl.",
+   "Place the bowl on the robot's left on top of the bowl on the robot's right and release it.",
+   "Make a stack by moving the robot's left bowl onto its right bowl, with the left bowl on top.",
+   "Grasp the bowl on the robot's left, lift it, and set it on top of the bowl on the robot's right.",
+   "Pick up the bowl to the left of the robot and place it on top of the bowl to the right of the robot"
+  ],
+  "canon": {
+   "vague": "Stack the left bowl on the right",
+   "specific": "Pick up the bowl to the left of the robot and place it on top of the bowl to the right of the robot",
+   "vague_norm": "stack the left bowl on the right",
+   "specific_norm": "pick up the bowl to the left of the robot and place it on top of the bowl to the right of the robot"
+  },
+  "norm": {
+   "stack the left bowl on the right bowl": {
+    "group": "bad",
+    "idx": 0,
+    "flat": 62
+   },
+   "left bowl atop right bowl": {
+    "group": "bad",
+    "idx": 1,
+    "flat": 63
+   },
+   "set the left bowl upon the right bowl": {
+    "group": "bad",
+    "idx": 2,
+    "flat": 64
+   },
+   "rest the left bowl on the right bowl": {
+    "group": "bad",
+    "idx": 3,
+    "flat": 65
+   },
+   "stack left bowl over right bowl": {
+    "group": "bad",
+    "idx": 4,
+    "flat": 66
+   },
+   "right bowl below, left bowl stacked on top": {
+    "group": "bad",
+    "idx": 5,
+    "flat": 67
+   },
+   "put the left bowl atop the right bowl": {
+    "group": "bad",
+    "idx": 6,
+    "flat": 68
+   },
+   "use the bowl on the robot's right as the base, with the bowl on the robot's left resting on top of it": {
+    "group": "bad",
+    "idx": 7,
+    "flat": 69
+   },
+   "the bowl on the robot's left should end up on top of the bowl on the robot's right, forming a single stack": {
+    "group": "bad",
+    "idx": 8,
+    "flat": 70
+   },
+   "tidy up the bowls by giving the bowl on the robot's left a resting place atop the bowl on the robot's right": {
+    "group": "bad",
+    "idx": 9,
+    "flat": 71
+   },
+   "stack the left bowl on the right": {
+    "group": "bad",
+    "idx": 10,
+    "flat": 72
+   },
+   "pick up the bowl on the robot's left and place it on top of the bowl on the robot's right": {
+    "group": "good",
+    "idx": 0,
+    "flat": 73
+   },
+   "move the bowl on the robot's left onto the bowl on the robot's right to form a stack": {
+    "group": "good",
+    "idx": 1,
+    "flat": 74
+   },
+   "lift the bowl on the robot's left and lower it onto the bowl on the robot's right": {
+    "group": "good",
+    "idx": 2,
+    "flat": 75
+   },
+   "stack the bowl on the robot's left on top of the bowl on the robot's right, leaving the right bowl in place": {
+    "group": "good",
+    "idx": 3,
+    "flat": 76
+   },
+   "from the robot's viewpoint, pick up the left bowl and place it on top of the right bowl": {
+    "group": "good",
+    "idx": 4,
+    "flat": 77
+   },
+   "keep the bowl on the robot's right in place, then pick up the bowl on the robot's left and stack it on the right bowl": {
+    "group": "good",
+    "idx": 5,
+    "flat": 78
+   },
+   "pick up the robot's left bowl, move it directly above the robot's right bowl, and lower it onto the right bowl": {
+    "group": "good",
+    "idx": 6,
+    "flat": 79
+   },
+   "place the bowl on the robot's left on top of the bowl on the robot's right and release it": {
+    "group": "good",
+    "idx": 7,
+    "flat": 80
+   },
+   "make a stack by moving the robot's left bowl onto its right bowl, with the left bowl on top": {
+    "group": "good",
+    "idx": 8,
+    "flat": 81
+   },
+   "grasp the bowl on the robot's left, lift it, and set it on top of the bowl on the robot's right": {
+    "group": "good",
+    "idx": 9,
+    "flat": 82
+   },
+   "pick up the bowl to the left of the robot and place it on top of the bowl to the right of the robot": {
+    "group": "good",
+    "idx": 10,
+    "flat": 83
+   }
+  }
+ },
+ "_meta": {
+  "tasks": [
+   "SauceBottlesCrateTask",
+   "MustardInRightBinTask",
+   "LargerObjectRaisinBoxInBinTask",
+   "BowlStackingLeftOnRightTask"
+  ],
+  "n_flat": 84,
+  "src": "prompt_set.txt",
+  "hash": "63f25fa0bccc023458875fda7ed1661e388c321c"
+ }
+}

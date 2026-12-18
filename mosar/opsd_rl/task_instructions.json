@@ -1,0 +1,1528 @@
+{
+ "AnimalsInBinTask": {
+  "episode_length_s": 90,
+  "steps": 1350,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Put the lizards in the bin",
+   "vague": "Put away the animals",
+   "specific": "Pick up the two identical green lizard figurines and place them into the bin"
+  }
+ },
+ "AppleAndYogurtInBowlTask": {
+  "episode_length_s": 120,
+  "steps": 1800,
+  "attributes": [
+   "affordance"
+  ],
+  "instruction": {
+   "default": "Put the apple and yogurt in the bowl",
+   "vague": "Put the food items in the bowl",
+   "specific": "Pick up the red apple and the small yogurt container and place both inside the bowl"
+  }
+ },
+ "BagelsOnPlateTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Put the bagels on the plate",
+   "vague": "Plate some bagels",
+   "specific": "Pick up the two bagels from the table and place them onto the plate"
+  }
+ },
+ "BananaInBowlTask": {
+  "episode_length_s": 50,
+  "steps": 750,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Pick up the banana and place it in the bowl",
+   "vague": "Put the fruit in the bowl",
+   "specific": "Grasp the yellow banana and place it inside the red bowl on the table"
+  }
+ },
+ "BananaOnPlateTask": {
+  "episode_length_s": 40,
+  "steps": 600,
+  "attributes": [
+   ""
+  ],
+  "instruction": {
+   "default": "Pick up the banana and put it on the plate",
+   "vague": "Put fruit on the dish",
+   "specific": "Pick up the yellow banana and place it flat on the white ceramic plate"
+  }
+ },
+ "BananaThenRubiksCubeTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "conjunction"
+  ],
+  "instruction": {
+   "default": "put the banana then the cube in the bowl",
+   "vague": "put banana then cube away",
+   "specific": "First pick up the yellow banana and place it in the bowl, then pick up the rubiks cube and place it in the bowl after"
+  }
+ },
+ "BananasInBinOneMoreTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "semantics",
+   "counting"
+  ],
+  "instruction": {
+   "default": "Put one (1) more bananas in the grey bin.",
+   "vague": "Add a banana to the bin",
+   "specific": "Pick up one additional banana and place it in the grey bin alongside the ones already there"
+  }
+ },
+ "BananasInBinThreeTotalTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "semantics",
+   "counting"
+  ],
+  "instruction": {
+   "default": "Make sure there are 3 (three) bananas in the grey bin.",
+   "vague": "3 bananas in the bin",
+   "specific": "In addition to bananas in the bin, add one more banana to the grey bin until there are exactly three bananas inside"
+  }
+ },
+ "BananasInCrateTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "counting"
+  ],
+  "instruction": {
+   "default": "Put 2 bananas in the crate",
+   "vague": "Put 2 bananas in the container",
+   "specific": "Put 2 bananas in the purple crate. Make sure there are exactly 2 (two) bananas in the crate."
+  }
+ },
+ "BananasOutOfBinTask": {
+  "episode_length_s": 90,
+  "steps": 1350,
+  "attributes": [
+   "semantics",
+   "spatial"
+  ],
+  "instruction": {
+   "specific": "Take all the bananas out of the grey bin and put it on the table.",
+   "default": "Take the bananas out",
+   "vague": "Empty the grey bin"
+  }
+ },
+ "BBQSauceInBinTask": {
+  "episode_length_s": 90,
+  "steps": 1350,
+  "attributes": [
+   "color",
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Put the red BBQ sauce bottles in the grey bin",
+   "vague": "Put the bbq sauce bottles away",
+   "specific": "Pick up the two red BBQ sauce bottles from the table and place them into the grey bin"
+  }
+ },
+ "LargerObjectRaisinBoxInBinTask": {
+  "episode_length_s": 30,
+  "steps": 450,
+  "attributes": [
+   "size"
+  ],
+  "instruction": {
+   "default": "Place the larger object in the grey bin.",
+   "vague": "Put the larger object away",
+   "specific": "Compare the objects and put the larger raisin box in the grey bin"
+  }
+ },
+ "BlackItemsInBinTask": {
+  "episode_length_s": 120,
+  "steps": 1800,
+  "attributes": [
+   "color",
+   "sorting"
+  ],
+  "instruction": {
+   "default": "Put the black items in the grey bin",
+   "vague": "Clean up the dark items",
+   "specific": "Identify all black-colored objects on the table and place them into the grey bin"
+  }
+ },
+ "BlockStackingOrderAgnosticTask": {
+  "episode_length_s": 90,
+  "steps": 1350,
+  "attributes": [
+   "stacking"
+  ],
+  "instruction": {
+   "default": "Stack the blocks into a tower",
+   "vague": "Build a tower",
+   "specific": "Pick up the colored blocks and stack them vertically on top of each other, forming one tower"
+  }
+ },
+ "BlockStackingSpecifiedOrderTask": {
+  "episode_length_s": 90,
+  "steps": 1350,
+  "attributes": [
+   "stacking",
+   "color"
+  ],
+  "instruction": {
+   "default": "Stack the blocks in the order from bottom to top: red, blue, green, yellow",
+   "vague": "Stack in the order of red, blue, green, yellow",
+   "specific": "Build a tower by placing the red block first, then the blue block on top, then the green, and finally the yellow block on top as a single tower"
+  }
+ },
+ "BlocksInBinTask": {
+  "episode_length_s": 150,
+  "steps": 2250,
+  "attributes": [
+   "sorting"
+  ],
+  "instruction": {
+   "default": "Sort all colored blocks into the bin",
+   "vague": "Put away the colored blocks",
+   "specific": "Put away the solidly-colored wooden blocks from the table and place them all into the bin"
+  }
+ },
+ "PlasticBottlesInSquarePailTask": {
+  "episode_length_s": 180,
+  "steps": 2700,
+  "attributes": [
+   "semantics",
+   "sorting",
+   "size"
+  ],
+  "instruction": {
+   "default": "Put all the small plastic bottles in the square pail",
+   "vague": "Clean up small bottles in the square pail",
+   "specific": "Pick up the three small plastic bottles and place them inside the square shaped pail"
+  }
+ },
+ "BowlInBinTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   ""
+  ],
+  "instruction": {
+   "default": "put the bowl in the grey bin",
+   "vague": "put away bowl",
+   "specific": "Pick up the bowl from the table and place it inside the grey bin"
+  }
+ },
+ "BowlStackingLeftOnRightTask": {
+  "episode_length_s": 20,
+  "steps": 300,
+  "attributes": [
+   "spatial"
+  ],
+  "instruction": {
+   "default": "Stack the left bowl on the right bowl",
+   "vague": "Stack the left bowl on the right",
+   "specific": "Pick up the bowl to the left of the robot and place it on top of the bowl to the right of the robot"
+  }
+ },
+ "BowlStackingRightOnLeftTask": {
+  "episode_length_s": 20,
+  "steps": 300,
+  "attributes": [
+   "spatial"
+  ],
+  "instruction": {
+   "default": "Stack the right bowl on the left bowl",
+   "vague": "Stack the right bowl on the left",
+   "specific": "Pick up the bowl to the right of the robot and place it on top of the bowl to the left of the robot"
+  }
+ },
+ "ButterAboveRaisinTask": {
+  "episode_length_s": 40,
+  "steps": 600,
+  "attributes": [
+   "spatial"
+  ],
+  "instruction": {
+   "specific": "Place the butter on top of the raisin box. The butter should end up on the raisin box.",
+   "vague": "Put butter on raisin box",
+   "default": "Pick up the butter box and place it on top of the raisin box"
+  }
+ },
+ "CannedFoodInBinTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Put the canned food in the grey bin",
+   "vague": "Put away cans",
+   "specific": "Put the small canned tuna in the grey bin"
+  }
+ },
+ "ClampInRightBinTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "semantics",
+   "spatial"
+  ],
+  "instruction": {
+   "default": "Put the spring clamp in the right bin",
+   "vague": "Put the clamp in the right bin",
+   "specific": "Pick up the spring clamp from the table and place it in the bin on the right side"
+  }
+ },
+ "CleanUpToysTask": {
+  "episode_length_s": 300,
+  "steps": 4500,
+  "attributes": [
+   "sorting",
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Clean up all the smaller toys and leave the birdhouse on the table",
+   "vague": "Clean up everything except the birdhouse",
+   "specific": "Pick up every toy object (rubiks cube, lizard figurines, colored blocks) from the table and place them all into the bin. Please ignore the birdhouse and don't touch it."
+  }
+ },
+ "BigPumpkinInBinTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "size"
+  ],
+  "instruction": {
+   "default": "Put the bigger pumpkin in the bin",
+   "vague": "Put the big pumpkin away",
+   "specific": "Identify the larger pumpkin of the two pumpkins on the table and place it in the bin"
+  }
+ },
+ "ClearOrganicObjectsTask": {
+  "episode_length_s": 240,
+  "steps": 3600,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Clear away the organic objects",
+   "vague": "Put away all the food items",
+   "specific": "Identify every organic fruits and vegetables (lemon, lime, orange, pomegranate, pumpkin, red onion, avocado) on the table and place each into the bin"
+  }
+ },
+ "ClutterPlasticTask": {
+  "episode_length_s": 180,
+  "steps": 2700,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Put all plastic bottles away in the bin",
+   "vague": "Clean up all the bottles",
+   "specific": "Pick up all three plastic bottles (milk jug, utility jug, and plastic bottle) from the table and place them into the bin"
+  }
+ },
+ "ClutterPumpkinTask": {
+  "episode_length_s": 90,
+  "steps": 1350,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Put all the pumpkins away in the bin",
+   "vague": "Clean up pumpkins",
+   "specific": "Pick up the big and small pumpkins from the table and place them all into the bin"
+  }
+ },
+ "SmallPumpkinInBinTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "size"
+  ],
+  "instruction": {
+   "default": "Put the small pumpkin in the bin",
+   "vague": "Put away the small pumpkin",
+   "specific": "Identify the smaller pumpkin of the two pumpkins on the table and place it in the bin"
+  }
+ },
+ "CoffeePotInBinTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Put the coffee pot in the grey bin",
+   "vague": "Put away the coffee pot",
+   "specific": "Pick up the black speckled coffee pot and place it inside the grey bin"
+  }
+ },
+ "CondimentsInBinTask": {
+  "episode_length_s": 180,
+  "steps": 2700,
+  "attributes": [
+   "semantics",
+   "sorting"
+  ],
+  "instruction": {
+   "default": "Sort the sauce condiments into the grey bin",
+   "vague": "Put the sauces away",
+   "specific": "Pick up each sauce condiment bottle from the table and place it into the grey bin"
+  }
+ },
+ "CookingClearPlateTask": {
+  "episode_length_s": 180,
+  "steps": 2700,
+  "attributes": [
+   "color",
+   "sorting"
+  ],
+  "instruction": {
+   "default": "Put the two measuring cups outside of the plate",
+   "vague": "Clear the plate",
+   "specific": "Pick up the orange measuring cup and the blue measuring cup from the plate and place each on the table surface"
+  }
+ },
+ "PickOrangeObjectTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "color"
+  ],
+  "instruction": {
+   "default": "Pick up the orange measuring cup",
+   "vague": "Pick up orange-colored thing",
+   "specific": "Identify and pick up the orange-colored object from the cooking area"
+  }
+ },
+ "CookingPickPastaToolTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "spatial",
+   "vague",
+   "color"
+  ],
+  "instruction": {
+   "default": "Move the pink tool from this utensil container to the other utensil holder",
+   "vague": "Move the pink tool over to the other container",
+   "specific": "Remove the pink pasta tool from its current utensil container and place it in the other utensil holder"
+  }
+ },
+ "CubesAndBlocksInBinTask": {
+  "episode_length_s": 240,
+  "steps": 3600,
+  "attributes": [
+   "sorting",
+   "conjunction"
+  ],
+  "instruction": {
+   "default": "Put all the cubes and blocks in the bin",
+   "vague": "Put blocks away",
+   "specific": "Pick up every solid-colored cube and rubiks cubes from the table and place them all into the bin"
+  }
+ },
+ "DishesInBinTask": {
+  "episode_length_s": 180,
+  "steps": 2700,
+  "attributes": [
+   "vague",
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Put the dishware in the grey bin",
+   "vague": "Put away dishes",
+   "specific": "Pick up the two mugs and a bowl from the table and place them into the grey bin"
+  }
+ },
+ "ElectronicsInBinTask": {
+  "episode_length_s": 180,
+  "steps": 2700,
+  "attributes": [
+   "semantics",
+   "sorting"
+  ],
+  "instruction": {
+   "default": "Put the electronic devices in the grey bin",
+   "vague": "Put the gadgets away",
+   "specific": "Identify every electronic device on the table and place each one into the grey bin"
+  }
+ },
+ "FoodPackingByColorTask": {
+  "episode_length_s": 120,
+  "steps": 1800,
+  "attributes": [
+   "spatial",
+   "sorting",
+   "color"
+  ],
+  "instruction": {
+   "default": "Pack yellow objects in right container and blue object in the left container",
+   "vague": "Sort things by color",
+   "specific": "Pick up the yellow can and place it in the right container, then pick up the blue object and place it in the left container"
+  }
+ },
+ "FoodPacking1BoxesTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Pack boxed foods into the bin",
+   "vague": "Pack boxes",
+   "specific": "Pick up the boxed food item and place it inside the bin"
+  }
+ },
+ "FoodPacking1CansTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Pack canned foods into the bin",
+   "vague": "Pack cans",
+   "specific": "Pick up the canned food item and place it inside the bin"
+  }
+ },
+ "FoodPacking2BoxesTask": {
+  "episode_length_s": 180,
+  "steps": 2700,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Pack boxed foods into the bin",
+   "vague": "Pack boxes",
+   "specific": "Pick up each boxed food item and place them all inside the bin"
+  }
+ },
+ "FoodPacking2CansTask": {
+  "episode_length_s": 180,
+  "steps": 2700,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Pack canned foods into the bin",
+   "vague": "Pack cans",
+   "specific": "Pick up each canned food item and place them all inside the bin"
+  }
+ },
+ "FoodPacking3BoxesTask": {
+  "episode_length_s": 240,
+  "steps": 3600,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Pack boxed foods into the bin",
+   "vague": "Pack boxes",
+   "specific": "Pick up all three boxed food items and place each one inside the bin"
+  }
+ },
+ "FoodPacking3CansTask": {
+  "episode_length_s": 240,
+  "steps": 3600,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Pack canned foods into the bin",
+   "vague": "Pack cans",
+   "specific": "Pick up all three canned food items and place each one inside the bin"
+  }
+ },
+ "FruitsGreenLimesOnPlateTask": {
+  "episode_length_s": 90,
+  "steps": 1350,
+  "attributes": [
+   "color"
+  ],
+  "instruction": {
+   "default": "Put all the green fruit on the plate",
+   "vague": "Plate green fruits",
+   "specific": "Put all green limes on the table and place them on the flat, beige colored plate"
+  }
+ },
+ "FruitsMovingTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "color"
+  ],
+  "instruction": {
+   "default": "Move an orange to the white bowl",
+   "vague": "Move orange to white bowl",
+   "specific": "Pick up one orange citrus fruit and place it inside the white bowl"
+  }
+ },
+ "FruitsMovingOrangeOrLimeTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "conjunction"
+  ],
+  "instruction": {
+   "default": "Move an orange or a lime to the wood bowl",
+   "vague": "Put an orange or lime fruit in the wooden bowl",
+   "specific": "Select either an orange or a green lime and place it inside the wooden bowl"
+  }
+ },
+ "FruitsOnionTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Put the onion in the wood bowl",
+   "vague": "Put the vegetable in the wood bowl",
+   "specific": "Pick up the round onion and place it inside the wooden bowl"
+  }
+ },
+ "FruitsOnionToPlateTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "semantics",
+   "vague"
+  ],
+  "instruction": {
+   "default": "Put the onion on the plate",
+   "vague": "Plate the onion",
+   "specific": "Pick up the round onion and place it on the flat plate"
+  }
+ },
+ "FruitsOrangesOnPlateTask": {
+  "episode_length_s": 90,
+  "steps": 1350,
+  "attributes": [
+   "counting",
+   "vague",
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Put all the oranges on the plate",
+   "vague": "Plate the oranges",
+   "specific": "Pick up all of the orange citrus fruit from the table and place them all on the plate, there should be two oranges on the plate"
+  }
+ },
+ "FruitsOnPlateTask": {
+  "episode_length_s": 300,
+  "steps": 4500,
+  "attributes": [
+   "semantics",
+   "vague"
+  ],
+  "instruction": {
+   "default": "Put all the fruits on the plate",
+   "vague": "Put fruits on the plate",
+   "specific": "Pick up all fruits that are on the table and place them all onto the large round plate"
+  }
+ },
+ "FruitsOnPlate3Task": {
+  "episode_length_s": 200,
+  "steps": 3000,
+  "attributes": [
+   "semantics",
+   "vague",
+   "counting"
+  ],
+  "instruction": {
+   "default": "Put three (3) fruits on the plate",
+   "vague": "Put three fruit on the plate",
+   "specific": "Select exactly three fruits (lemon, lime, orange, pomegranate) from the table and place all of them on the plate"
+  }
+ },
+ "GrabABagelTask": {
+  "episode_length_s": 30,
+  "steps": 450,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Grab a bagel",
+   "vague": "Grab some bread",
+   "specific": "Reach for one of the bagels on the table and pick it up"
+  }
+ },
+ "GrabAFruitTask": {
+  "episode_length_s": 30,
+  "steps": 450,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Pick up a fruit",
+   "vague": "Grab a fruit",
+   "specific": "Reach for and grasp any one of the fruits on the table and lift it off the surface"
+  }
+ },
+ "GreenSpoonsInPotTask": {
+  "episode_length_s": 180,
+  "steps": 2700,
+  "attributes": [
+   "reorientation",
+   "color"
+  ],
+  "instruction": {
+   "default": "Put the green spoons in the pot",
+   "vague": "Put the green utensils in the pot",
+   "specific": "Pick up all green-colored spoons and place them inside the cooking pot"
+  }
+ },
+ "JugsOnShelfTask": {
+  "episode_length_s": 120,
+  "steps": 1800,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Put all the jugs on the shelf",
+   "vague": "Put the jugs on the shelf",
+   "specific": "Pick up both jugs from the table and place them on the shelf"
+  }
+ },
+ "KeyboardOutOfBinTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "spatial"
+  ],
+  "instruction": {
+   "default": "Take the keyboard out of the bin and put it on the table",
+   "vague": "Take the keyboard out",
+   "specific": "Reach into the bin, grasp the keyboard, lift it out, and place it on the table surface"
+  }
+ },
+ "ToyInBinTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "specific": "Put the green lizard figurine away in the grey bin",
+   "default": "Put the lizard away in the bin",
+   "vague": "Put the toy away"
+  }
+ },
+ "MarkerInMugTask": {
+  "episode_length_s": 40,
+  "steps": 600,
+  "attributes": [
+   "affordance"
+  ],
+  "instruction": {
+   "default": "Put the whiteboard marker in the mug",
+   "vague": "Put the marker in the mug",
+   "specific": "Pick up the marker and drop it vertically into the mug, make sure the marker stands upright"
+  }
+ },
+ "MouseOnKeyboardTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Put the computer mouse on the keyboard",
+   "vague": "Put the mouse on the keyboard",
+   "specific": "Pick up the computer mouse and place it on top of the keyboard"
+  }
+ },
+ "MoveBananaToBagelPlateTask": {
+  "episode_length_s": 90,
+  "steps": 1350,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Move the bananas to the bagel plate",
+   "vague": "Put the bananas with the bagels",
+   "specific": "Pick up the yellow bananas and transfer them onto the plate containing the bagels"
+  }
+ },
+ "MustardAboveRaisinTask": {
+  "episode_length_s": 40,
+  "steps": 600,
+  "attributes": [
+   "spatial"
+  ],
+  "instruction": {
+   "default": "Place the mustard on the raisin box. ",
+   "vague": "Put bottle on box",
+   "specific": "Pick up the mustard bottle and put it on top of the raisin box. The mustard should end up directly above the raisin box."
+  }
+ },
+ "MustardInLeftBinTask": {
+  "episode_length_s": 30,
+  "steps": 450,
+  "attributes": [
+   "spatial"
+  ],
+  "instruction": {
+   "default": "Put the mustard in the left bin",
+   "vague": "Use the left bin for mustard",
+   "specific": "Pick up the mustard bottle and place it in the bin on the left side"
+  }
+ },
+ "MustardInRightBinTask": {
+  "episode_length_s": 30,
+  "steps": 450,
+  "attributes": [
+   "spatial"
+  ],
+  "instruction": {
+   "default": "Put the mustard in the right bin",
+   "vague": "Use the right bin for mustard",
+   "specific": "Pick up the mustard bottle and place it in the bin on the right side"
+  }
+ },
+ "NonHammerToolsInRightBinTask": {
+  "episode_length_s": 180,
+  "steps": 2700,
+  "attributes": [
+   "semantics",
+   "spatial",
+   "sorting"
+  ],
+  "instruction": {
+   "default": "Put the non-hammer tools in the right bin",
+   "vague": "Sort non-hammer tools to the right",
+   "specific": "Pick up the cordless drill and the spring clamp and place both in the bin on the right side, leaving the hammers untouched"
+  }
+ },
+ "OneBottleInSquarePailTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Put any white plastic bottle in the square pail",
+   "vague": "Put a bottle in the square pail",
+   "specific": "Pick up one of the three white plastic bottles and place it inside the square pail"
+  }
+ },
+ "OneBottleOnShelfTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Put any white plastic bottle on the shelf",
+   "vague": "Put a bottle on the shelf",
+   "specific": "Pick up one of the three white plastic bottles and place it on the shelf"
+  }
+ },
+ "PhoneOrRemoteInBinTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "conjunction"
+  ],
+  "instruction": {
+   "default": "Put the phone or the remote in the grey bin",
+   "vague": "Put the phone or the remote away",
+   "specific": "Choose either the black phone or the remote control and it into the grey bin next to the keyboard"
+  }
+ },
+ "PickDrillTask": {
+  "episode_length_s": 40,
+  "steps": 600,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Pick up the cordless drill.",
+   "vague": "Get the drill",
+   "specific": "Pick up the orange cordless electric drill and lift it off the table"
+  }
+ },
+ "PickGlassesTask": {
+  "episode_length_s": 30,
+  "steps": 450,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Pick up the eye glasses",
+   "vague": "Grab the glasses",
+   "specific": "Pick up the pair of black eyeglasses that's sitting on the table"
+  }
+ },
+ "PickUpBluePitcherTask": {
+  "episode_length_s": 30,
+  "steps": 450,
+  "attributes": [
+   "color",
+   "affordance"
+  ],
+  "instruction": {
+   "default": "Pick up the large blue pitcher",
+   "vague": "Pick up blue object",
+   "specific": "Pick up the large blue pitcher on the table by the side handle and lift it off the table"
+  }
+ },
+ "PickUpGreenObjectTask": {
+  "episode_length_s": 30,
+  "steps": 450,
+  "attributes": [
+   "color"
+  ],
+  "instruction": {
+   "default": "Pick up the green vegetable block",
+   "vague": "Pick up the green object",
+   "specific": "Identify the green vegetable block on the table and lift it off the table"
+  }
+ },
+ "PinkSpoonInPotTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "color",
+   "affordance"
+  ],
+  "instruction": {
+   "default": "Put the pink spaghetti spoon in the pot",
+   "vague": "Put the pink spoon in the pot",
+   "specific": "Pick up the pink spaghetti serving spoon that's on the left plate and place it inside the pot in the center of the table"
+  }
+ },
+ "PutBowlOnShelfTopTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "spatial"
+  ],
+  "instruction": {
+   "default": "Put the serving bowl anywhere on the shelf in front of you",
+   "vague": "Put the bowl on shelf",
+   "specific": "Pick up the white serving bowl that's on the table to the right and place it on any open space on the shelf on the center of the table"
+  }
+ },
+ "PutMugsOnShelfTask": {
+  "episode_length_s": 180,
+  "steps": 2700,
+  "attributes": [
+   "affordance",
+   "spatial",
+   "counting"
+  ],
+  "instruction": {
+   "default": "Put the two mugs on the shelf",
+   "vague": "Put the mugs on shelf",
+   "specific": "Pick up the two mugs from the table and place them on the shelf in front of you"
+  }
+ },
+ "PutTwoMugsOnShelfTask": {
+  "episode_length_s": 180,
+  "steps": 2700,
+  "attributes": [
+   "affordance",
+   "spatial",
+   "counting"
+  ],
+  "instruction": {
+   "default": "Put two (2) mugs on the wire shelf",
+   "vague": "Put the mugs on shelf",
+   "specific": "Select two mugs from the right side of the table and place them on the wire shelf in front of you"
+  }
+ },
+ "RecycleCartonTask": {
+  "episode_length_s": 90,
+  "steps": 1350,
+  "attributes": [
+   "semantics",
+   "vague"
+  ],
+  "instruction": {
+   "default": "Put the recyclable cartons in the grey bin",
+   "vague": "Recycle the cartons",
+   "specific": "Pick up the food cartons that can be recycled and place them into the grey bin in the center of the table"
+  }
+ },
+ "RecycleCartonsOnBoxTask": {
+  "episode_length_s": 90,
+  "steps": 1350,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Put the cartons that can be recycled on the box",
+   "vague": "Put the carton recyclables on the box",
+   "specific": "Identify the food cartons that can be recycled and put them on top of the brown square box."
+  }
+ },
+ "RecycleCartonsVerticalCrateTask": {
+  "episode_length_s": 90,
+  "steps": 1350,
+  "attributes": [
+   "semantics",
+   "spatial"
+  ],
+  "instruction": {
+   "default": "Put the cartons that can be recycled in the vertical crate",
+   "vague": "Recycle the cartons in the crate",
+   "specific": "Pick up the food cartons that can be recycled and place them into the vertical crate in the center of the table"
+  }
+ },
+ "RedDishesInBinTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "color",
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Put the red dishware in the grey bin",
+   "vague": "Clean up red dishware",
+   "specific": "Pick up each red mug and bowl from the table and place them in the grey bin"
+  }
+ },
+ "RedItemsInBinTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "color",
+   "sorting"
+  ],
+  "instruction": {
+   "default": "Put all the red things in the grey bin",
+   "vague": "Sort items by color",
+   "specific": "Identify every red-colored object on the table and place each one into the grey bin"
+  }
+ },
+ "ReorientAllMugsTask": {
+  "episode_length_s": 90,
+  "steps": 1350,
+  "attributes": [
+   "reorientation"
+  ],
+  "instruction": {
+   "default": "Reorient all the mugs upright so that the opening is facing upwards.",
+   "vague": "Make sure the mugs are upright",
+   "specific": "Check each mug on the table and if any are tipped over or inverted, rotate them so the opening faces upward. Leave it if it's already upright."
+  }
+ },
+ "ReorientJugTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "semantics",
+   "reorientation",
+   "affordance"
+  ],
+  "instruction": {
+   "default": "Stand the jug upright",
+   "vague": "Fix the jug",
+   "specific": "Grasp the jug that is tipped on its side place it upright"
+  }
+ },
+ "ReorientRedMugTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "reorientation",
+   "color"
+  ],
+  "instruction": {
+   "default": "Put the red mug upright so that the opening is facing upwards.",
+   "vague": "Fix the red cup",
+   "specific": "Check the red ceramic mug and if it is tipped over or inverted, rotate it so the opening faces upward. Leave it if already upright."
+  }
+ },
+ "ReorientWhiteMugsTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "reorientation",
+   "color"
+  ],
+  "instruction": {
+   "default": "Make sure all the white mugs are upright so that the opening is facing upwards.",
+   "vague": "Fix the cups",
+   "specific": "For each white mug that is tipped over or upside down, rotate it so the opening faces straight up"
+  }
+ },
+ "RubiksCubeAndBananaTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "conjunction"
+  ],
+  "instruction": {
+   "default": "Put the cube and the banana in the bowl",
+   "vague": "Put everything in the bowl",
+   "specific": "Pick up the rubiks cube and the yellow banana and place both inside the bowl"
+  }
+ },
+ "RubiksCubeBehindBowlTask": {
+  "episode_length_s": 30,
+  "steps": 450,
+  "attributes": [
+   "spatial"
+  ],
+  "instruction": {
+   "default": "Put the rubiks cube behind the bowl",
+   "vague": "Put the cube behind the bowl",
+   "specific": "Pick up the rubiks cube and place it on the table directly behind the bowl, further from you"
+  }
+ },
+ "RubiksCubeInFrontOfBowlTask": {
+  "episode_length_s": 30,
+  "steps": 450,
+  "attributes": [
+   "spatial"
+  ],
+  "instruction": {
+   "default": "Put the rubiks cube in front of the bowl",
+   "vague": "Put the cube in front of the bowl",
+   "specific": "Pick up the rubiks cube and place it on the table directly in front of the bowl, closer to you"
+  }
+ },
+ "RubiksCubeLeftOfBowlTask": {
+  "episode_length_s": 30,
+  "steps": 450,
+  "attributes": [
+   "spatial"
+  ],
+  "instruction": {
+   "default": "Put the rubiks cube to the left of the bowl",
+   "vague": "Put the cube left of the bowl",
+   "specific": "Pick up the rubiks cube and place it on the table to the left side of the bowl"
+  }
+ },
+ "RubiksCubeOrBananaTask": {
+  "episode_length_s": 30,
+  "steps": 450,
+  "attributes": [
+   "conjunction"
+  ],
+  "instruction": {
+   "default": "Put the cube or the banana in the bowl",
+   "vague": "Choose an object and put it in the bowl",
+   "specific": "Choose either the rubiks cube or the yellow banana and place it inside the bowl"
+  }
+ },
+ "RubiksCubeRightOfBowlTask": {
+  "episode_length_s": 30,
+  "steps": 450,
+  "attributes": [
+   "spatial"
+  ],
+  "instruction": {
+   "default": "Put the rubiks cube to the right of the bowl",
+   "vague": "Put the cube right of the bowl",
+   "specific": "Pick up the rubiks cube and place it on the table to the right side of the bowl"
+  }
+ },
+ "Stack3RubiksCubeTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "stacking"
+  ],
+  "instruction": {
+   "default": "Stack the rubiks cubes in a tower",
+   "vague": "Stack everything in a tower",
+   "specific": "Pick up the rubiks cubes and stack them vertically on top of each other on the table"
+  }
+ },
+ "RubiksCubeTask": {
+  "episode_length_s": 40,
+  "steps": 600,
+  "attributes": [
+   ""
+  ],
+  "instruction": {
+   "default": "Put the cube in the bowl",
+   "vague": "Put it in the bowl",
+   "specific": "Pick up the rubiks cube that's on the table and place it inside the bowl"
+  }
+ },
+ "RubiksCubeThenBananaTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "conjunction"
+  ],
+  "instruction": {
+   "default": "Put the cube then the banana in the bowl",
+   "vague": "Put the cube then banana in the bowl",
+   "specific": "First pick up the rubiks cube that's on the table and place it in the bowl, then pick up the yellow banana and place it in the bowl"
+  }
+ },
+ "RubiksCubesInBinTask": {
+  "episode_length_s": 120,
+  "steps": 1800,
+  "attributes": [
+   "sorting"
+  ],
+  "instruction": {
+   "default": "Sort all rubiks cubes into the bin",
+   "vague": "Put away rubiks cubes",
+   "specific": "Pick up only the three rubiks cube from the table and place them all into the grey bin"
+  }
+ },
+ "SauceBottlesCrateTask": {
+  "episode_length_s": 40,
+  "steps": 600,
+  "attributes": [
+   "color",
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Put the red bbq sauce bottle in the crate",
+   "vague": "Put the red bottle away",
+   "specific": "Pick up the red BBQ sauce bottle and place it inside the wooden crate"
+  }
+ },
+ "SmallerObjectButterInBinTask": {
+  "episode_length_s": 30,
+  "steps": 450,
+  "attributes": [
+   "size"
+  ],
+  "instruction": {
+   "default": "Place the smaller object in the grey bin.",
+   "vague": "Put one in the bin",
+   "specific": "Compare the objects on the table, identify the smaller one, and place it in the grey bin"
+  }
+ },
+ "SmartphoneInBinTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Put the smartphone in the grey bin",
+   "vague": "Put the phone in the bin",
+   "specific": "Pick up the smartphone in front of you and place it inside the grey bin alongside the keyboard"
+  }
+ },
+ "SpoonInMugTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "affordance",
+   "spatial"
+  ],
+  "instruction": {
+   "default": "Put the metal spoon that's in the wooden bowl in the mug",
+   "vague": "Put the spoon in the mug",
+   "specific": "Take the metal spoon in the wooden bowl and place it inside the ceramic mug with the handle sticking out"
+  }
+ },
+ "SpoonsInPotTask": {
+  "episode_length_s": 180,
+  "steps": 2700,
+  "attributes": [
+   "reorientation",
+   "semantics",
+   "affordance"
+  ],
+  "instruction": {
+   "default": "Put all of the serving spoons with no holes in the pot",
+   "vague": "Put the spoons with no holes in the pot",
+   "specific": "Pick up all of the serving spoons (two green, one red) with no holes from the table and place them inside the cooking pot"
+  }
+ },
+ "StackWhiteMugsTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "stacking",
+   "color"
+  ],
+  "instruction": {
+   "default": "Stack the white mugs on top of each other.",
+   "vague": "Stack the white mugs ",
+   "specific": "Take a white mug and place it on top of the other white mug"
+  }
+ },
+ "StackYellowOnRedTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "stacking"
+  ],
+  "instruction": {
+   "default": "Stack the yellow block on the red block",
+   "vague": "Stack blocks: yellow on red",
+   "specific": "Pick up the yellow block on the left and place it precisely on top of the red block in front of the birdhouse"
+  }
+ },
+ "TakeMeasuringSpoonOutTask": {
+  "episode_length_s": 40,
+  "steps": 600,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Take the white colored measuring spoon out of the red bowl and put it on the table.",
+   "vague": "Take the measuring spoon out of the bowl",
+   "specific": "Reach into the bowl, grasp the measuring spoon, lift it out, and place it on the table surface"
+  }
+ },
+ "TakeMugsOffOfShelfTask": {
+  "episode_length_s": 180,
+  "steps": 2700,
+  "attributes": [
+   "semantics",
+   "affordance"
+  ],
+  "instruction": {
+   "default": "Take the mugs off the shelf",
+   "vague": "Clear the shelf",
+   "specific": "Remove each mug from the second level of the shelf and place them on the table below"
+  }
+ },
+ "TakeSpatulaOffShelfTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "affordance",
+   "spatial"
+  ],
+  "instruction": {
+   "default": "Take the spatula off the shelf and put it on the table",
+   "vague": "Take the spatula off the shelf",
+   "specific": "Reach up and remove the spatula from the shelf, then place it flat on the table surface"
+  }
+ },
+ "ThrowAwayAppleTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Throw away the apple",
+   "vague": "Toss the apple",
+   "specific": "Pick up the red apple from the table and drop it into the grey bin to discard it"
+  }
+ },
+ "ThrowAwaySnacksTask": {
+  "episode_length_s": 120,
+  "steps": 1800,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Put away the snacks in the bin",
+   "vague": "Throw away the snacks",
+   "specific": "Pick up each snack item from the table and drop it into the bin to discard"
+  }
+ },
+ "ToolOrganizationBothTask": {
+  "episode_length_s": 180,
+  "steps": 2700,
+  "attributes": [
+   "semantics",
+   "spatial"
+  ],
+  "instruction": {
+   "default": "Put hammers in the right bin and do not touch anything else",
+   "vague": "Put hammers in the right bin",
+   "specific": "Pick up the red hammer and the black hammer and place them in the bin on the right side, leaving all other tools untouched"
+  }
+ },
+ "HammersInLeftBinTask": {
+  "episode_length_s": 180,
+  "steps": 2700,
+  "attributes": [
+   "semantics",
+   "spatial",
+   "color"
+  ],
+  "instruction": {
+   "default": "Put the red hammer and black hammer in the left bin",
+   "vague": "Put hammers in the left bin",
+   "specific": "Pick up the red-handled hammer and the black-handled hammer and place both in the left bin"
+  }
+ },
+ "ToolOrganizationTask": {
+  "episode_length_s": 180,
+  "steps": 2700,
+  "attributes": [
+   "semantics",
+   "spatial",
+   "color"
+  ],
+  "instruction": {
+   "default": "Put the red hammer and black hammer in the left bin",
+   "vague": "Put hammers in the left bin",
+   "specific": "Pick up the red-handled hammer and the black-handled hammer and place both in the left bin"
+  }
+ },
+ "ToolsPickingAllHammersTask": {
+  "episode_length_s": 240,
+  "steps": 3600,
+  "attributes": [
+   "semantics",
+   "spatial"
+  ],
+  "instruction": {
+   "default": "Take out all the hammers and put them on the table",
+   "vague": "Empty the hammers bin",
+   "specific": "Remove every hammer from the left bin and place each one on the table in front of you"
+  }
+ },
+ "ToolsPickingDrillTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "spatial",
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Select the cordless drill and put it on the table",
+   "vague": "Get the drill",
+   "specific": "Pick up the cordless electric drill and place it on the table surface"
+  }
+ },
+ "ToolsPickingHammerTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "semantics",
+   "spatial",
+   "color"
+  ],
+  "instruction": {
+   "default": "Select the blue hammer and put it on the table",
+   "vague": "Get the blue hammer",
+   "specific": "Reach into the tool area, grasp the blue-handled hammer, and place it flat on the table surface"
+  }
+ },
+ "UnstackRubiksCubeTask": {
+  "episode_length_s": 90,
+  "steps": 1350,
+  "attributes": [
+   "stacking"
+  ],
+  "instruction": {
+   "default": "Unstack the rubiks cube tower",
+   "vague": "Unstack the tower",
+   "specific": "Remove each rubiks cube from the stacked tower one at a time and place them separately on the table"
+  }
+ },
+ "UtensilsInMugTask": {
+  "episode_length_s": 90,
+  "steps": 1350,
+  "attributes": [
+   "semantics",
+   "affordance"
+  ],
+  "instruction": {
+   "default": "Put the fork and spoon in the ceramicmug",
+   "vague": "Put the utensils in the mug",
+   "specific": "Take the fork on the bagel plate and put it in the ceramic mug, and take the spoon from the red bowl and put it in the mug"
+  }
+ },
+ "WhiteMugInCenterOfTableTask": {
+  "episode_length_s": 30,
+  "steps": 450,
+  "attributes": [
+   "color",
+   "spatial"
+  ],
+  "instruction": {
+   "default": "Put the white mug in the center of the table.",
+   "vague": "Move the mug to the center",
+   "specific": "Pick up the white ceramic mug and place it in the center of the table surface away from the other objects"
+  }
+ },
+ "WhiteMugsInBinTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "color"
+  ],
+  "instruction": {
+   "specific": "Put the two white mugs in the grey bin",
+   "default": "Clean up the white mugs",
+   "vague": "Put away all mugs"
+  }
+ },
+ "WoodSpatulaToBowlTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Put the wooden spatula in the bowl",
+   "vague": "Put the wood utensil in the bowl",
+   "specific": "Pick up the wooden spatula from the utensils box on the table and place it inside the wooden bowl in the center of the table"
+  }
+ },
+ "YellowAndWhiteObjectsInBinTask": {
+  "episode_length_s": 60,
+  "steps": 900,
+  "attributes": [
+   "color",
+   "conjunction"
+  ],
+  "instruction": {
+   "default": "Put all white objects and yellow objects in the grey bin",
+   "vague": "Clean up white and yellow objects",
+   "specific": "Identify the white-colored and yellow-colored object on the table and place each one into the grey bin"
+  }
+ },
+ "YogurtInBowlTask": {
+  "episode_length_s": 40,
+  "steps": 600,
+  "attributes": [
+   "color",
+   "size"
+  ],
+  "instruction": {
+   "default": "Put the small red yogurt in the red bowl",
+   "vague": "Put the yogurt in the bowl",
+   "specific": "Pick up the small red yogurt container and place it inside the red bowl"
+  }
+ },
+ "SaladDressingInCrateTask": {
+  "episode_length_s": 40,
+  "steps": 600,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Put the salad dressing bottle in the crate",
+   "vague": "Put the dressing away",
+   "specific": "Pick up the salad dressing bottle and place it inside the wooden crate"
+  }
+ },
+ "MugInCrateTask": {
+  "episode_length_s": 40,
+  "steps": 600,
+  "attributes": [
+   "semantics"
+  ],
+  "instruction": {
+   "default": "Put the ceramic mug in the crate",
+   "vague": "Put the mug away",
+   "specific": "Pick up the ceramic mug and place it inside the wooden crate"
+  }
+ }
+}

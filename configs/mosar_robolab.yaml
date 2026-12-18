@@ -1,0 +1,240 @@
+# MOSAR on RoboLab (Table 1): the resolved configuration of the reported run.
+# Paths come from the environment (set by scripts/train.sh); everything else is fixed.
+hydra:
+  run:
+    dir: .
+  output_subdir: null
+
+env:
+  train:
+    env_type: robolab
+    total_num_envs: 128
+    auto_reset: true
+    ignore_terminations: false
+    use_rel_reward: false
+    reward_coef: 1.0
+    success_reward: 1.0
+    use_fixed_reset_state_ids: false
+    max_episode_steps: 450
+    max_steps_per_rollout_epoch: 450
+    seed: 0
+    group_size: 1
+    video_cfg:
+      save_video: false
+      info_on_video: true
+      fps: 15
+      video_base_dir: ${runner.logger.log_path}/video/train
+    init_params:
+      id:
+      - SauceBottlesCrateTask
+      - MustardInRightBinTask
+      - LargerObjectRaisinBoxInBinTask
+      - BowlStackingLeftOnRightTask
+      num_envs: null
+      task_description: null
+      instruction_type: mixed
+      perturb: pose7_perenv_train
+      perturb_seed: 7
+      perturb_seed_per_instance: true
+      fast_chunk: true
+      cam_h: 360
+      cam_w: 640
+      rendering_type: balanced
+      render_interval: 60
+    rollout_epoch: 1
+  eval:
+    env_type: robolab
+    total_num_envs: 48
+    auto_reset: true
+    ignore_terminations: true
+    use_rel_reward: false
+    reward_coef: 1.0
+    success_reward: 1.0
+    use_fixed_reset_state_ids: true
+    max_episode_steps: 450
+    max_steps_per_rollout_epoch: 450
+    seed: 0
+    group_size: 1
+    video_cfg:
+      save_video: true
+      info_on_video: true
+      fps: 15
+      video_base_dir: ${runner.logger.log_path}/video/eval
+    init_params:
+      id:
+      - SauceBottlesCrateTask
+      - MustardInRightBinTask
+      - LargerObjectRaisinBoxInBinTask
+      - BowlStackingLeftOnRightTask
+      num_envs: null
+      task_description: null
+      instruction_type: vague
+      perturb: pose7_perenv_train
+      perturb_seed: 7
+      perturb_seed_per_instance: true
+      fast_chunk: true
+      cam_h: 360
+      cam_w: 640
+      rendering_type: balanced
+      render_interval: 60
+    rollout_epoch: 1
+    is_eval: true
+  group_name: EnvGroup
+actor:
+  model:
+    model_type: openpi
+    model_path: ${oc.env:MOSAR_BASE_CKPT}
+    precision: null
+    num_action_chunks: 15
+    action_dim: 8
+    is_lora: true
+    lora_rank: 32
+    use_proprio: true
+    num_steps: 10
+    add_value_head: true
+    openpi:
+      config_name: pi05_robolab_rl
+      num_images_in_input: 2
+      noise_level: 0.5
+      action_chunk: 15
+      num_steps: 10
+      train_expert_only: false
+      action_env_dim: 8
+      noise_method: flow_sde
+      add_value_head: true
+      value_after_vlm: true
+      value_vlm_mode: mean_token
+      detach_critic_input: null
+      use_dsrl: false
+      dsrl_state_dim: 8
+      dsrl_action_noise_dim: 32
+      dsrl_num_q_heads: 10
+      dsrl_agg_q: mean
+      dsrl_image_latent_dim: 64
+      dsrl_state_latent_dim: 64
+      dsrl_hidden_dims:
+      - 128
+      - 128
+      - 128
+      sde_high_t_k: 3
+      value_teacher_aux: true
+      freeze_vision: true
+      train_joint_forward: true
+  fsdp_config:
+    strategy: fsdp
+    sharding_strategy: no_shard
+    gradient_checkpointing: false
+    cpu_offload: false
+    offload_pin_memory: false
+    reshard_after_forward: true
+    enable_gradient_accumulation: true
+    forward_prefetch: false
+    limit_all_gathers: false
+    backward_prefetch: null
+    use_orig_params: true
+    use_liger_kernel: false
+    mixed_precision:
+      param_dtype: null
+      reduce_dtype: null
+      buffer_dtype: null
+      cast_root_forward_inputs: false
+    amp_autocast:
+      enabled: false
+      precision: bf16
+    grad_scaler:
+      enabled: false
+      init_scale: null
+      growth_interval: null
+  group_name: ActorGroup
+  training_backend: fsdp
+  micro_batch_size: 120
+  global_batch_size: 1920
+  seed: 42
+  enable_offload: false
+  optim:
+    lr: 2.5e-06
+    value_lr: 0.0001
+    adam_beta1: 0.9
+    adam_beta2: 0.95
+    adam_eps: 1.0e-08
+    weight_decay: 0.01
+    clip_grad: 1.0
+    critic_warmup_steps: 0
+    total_training_steps: 200
+    min_lr_rate: 0.1
+    lr_scheduler: cosine
+weight_syncer:
+  type: patch
+  patch:
+    snapshot_device: cuda
+    delta_encoding: true
+    compression: none
+    init_sync:
+      enabled: true
+      prefixes: null
+      bucket_size: 134217728
+cluster:
+  num_nodes: 1
+  component_placement:
+    actor,env,rollout: ${oc.env:MOSAR_GPU_PLACEMENT,0-3}
+runner:
+  task_type: embodied
+  logger:
+    log_path: ${oc.env:MOSAR_RUN_DIR}
+    project_name: mosar
+    experiment_name: mosar
+    logger_backends:
+    - tensorboard
+  max_epochs: 200
+  max_steps: 15            # the reported checkpoint is iteration 15 (the LR schedule still spans 200)
+  only_eval: false
+  val_check_interval: -1
+  save_interval: 5
+  save_first_step: true
+  save_rolling: true
+  resume_dir: null
+  ckpt_path: null
+  per_worker_log: false
+  per_worker_log_path: null
+  weight_sync_interval: 1
+  overlap_env_bootstrap: false
+algorithm:
+  normalize_advantages: true
+  kl_penalty: kl
+  group_size: 1
+  reward_coef: 1.0
+  reward_type: chunk_level
+  logprob_type: chunk_level
+  entropy_type: token_level
+  update_epoch: 16
+  adv_type: gae
+  loss_type: actor_critic
+  loss_agg_func: token-mean
+  kl_beta: 0.0
+  entropy_bonus: 0
+  clip_ratio_high: 0.2
+  clip_ratio_low: 0.2
+  clip_ratio_c: 3.0
+  value_clip: 0.2
+  huber_delta: 10.0
+  value_aux_coef: 1.0
+  value_aux_decay_steps: 20
+  gamma: 0.99
+  gae_lambda: 0.95
+  filter_rewards: false
+  rewards_lower_bound: 0.1
+  rewards_upper_bound: 0.9
+rollout:
+  group_name: RolloutGroup
+  generation_backend: huggingface
+  recompute_logprobs: false
+  enable_offload: false
+  enable_torch_compile: false
+  pipeline_stage_num: 2
+  model:
+    model_path: ${oc.env:MOSAR_BASE_CKPT}
+    precision: null
+reward:
+  use_reward_model: false
+critic:
+  use_critic_model: false

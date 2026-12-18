@@ -1,0 +1,7 @@
+mosar.env
+runs/
+checkpoints/
+.venv*/
+__pycache__/
+*.pyc
+.cache/

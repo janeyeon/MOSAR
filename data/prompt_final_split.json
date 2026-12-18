@@ -1,0 +1,1696 @@
+{
+ "_meta": {
+  "source": "prompt_final.md",
+  "tasks": [
+   "SauceBottlesCrateTask",
+   "MustardInRightBinTask",
+   "LargerObjectRaisinBoxInBinTask",
+   "BowlStackingLeftOnRightTask"
+  ],
+  "types": [
+   "S-PROP",
+   "S-LANG",
+   "S-MO",
+   "S-AFF",
+   "S-INT"
+  ],
+  "train_ids": {
+   "SauceBottlesCrateTask": {
+    "S-PROP": [
+     2,
+     9
+    ],
+    "S-LANG": [
+     3,
+     9
+    ],
+    "S-MO": [
+     4,
+     8
+    ],
+    "S-AFF": [
+     3,
+     19
+    ],
+    "S-INT": [
+     2,
+     10
+    ]
+   },
+   "MustardInRightBinTask": {
+    "S-PROP": [
+     4,
+     11
+    ],
+    "S-LANG": [
+     2,
+     13
+    ],
+    "S-MO": [
+     1,
+     17
+    ],
+    "S-AFF": [
+     2,
+     13
+    ],
+    "S-INT": [
+     2,
+     9
+    ]
+   },
+   "LargerObjectRaisinBoxInBinTask": {
+    "S-PROP": [
+     9,
+     14
+    ],
+    "S-LANG": [
+     3,
+     15
+    ],
+    "S-MO": [
+     1,
+     6
+    ],
+    "S-AFF": [
+     6,
+     14
+    ],
+    "S-INT": [
+     4,
+     15
+    ]
+   },
+   "BowlStackingLeftOnRightTask": {
+    "S-PROP": [
+     1,
+     11
+    ],
+    "S-LANG": [
+     3,
+     9
+    ],
+    "S-MO": [
+     8,
+     15
+    ],
+    "S-AFF": [
+     5,
+     15
+    ],
+    "S-INT": [
+     5,
+     14
+    ]
+   }
+  },
+  "eval_rule": "유형마다 남은 18개(ID 순)의 위치 (0, 6, 11, 17) → 4개 · 과제당 20",
+  "teacher_rule": "prompt_prior.json base 최고(동률: base+s20+ours 합) · 400 문장 밖 · 고정",
+  "slots": "[교사(고정), 도전자 3(train 을 3개씩 순환)] — prompt_assign.t3c_slots",
+  "made": "analysis/make_final_split.py"
+ },
+ "SauceBottlesCrateTask": {
+  "train": [
+   {
+    "type": "S-PROP",
+    "id": 2,
+    "lab": "S-PROP-02",
+    "text": "Place the bottle with the red body inside the open purple crate."
+   },
+   {
+    "type": "S-LANG",
+    "id": 3,
+    "lab": "S-LANG-03",
+    "text": "Move the red BBQ sauce bottle into the open-topped purple crate."
+   },
+   {
+    "type": "S-MO",
+    "id": 4,
+    "lab": "S-MO-04",
+    "text": "Pick up the red bottle beside the left side of the crate in the image and place it inside the crate to the right of the red bottle in the initial image."
+   },
+   {
+    "type": "S-AFF",
+    "id": 3,
+    "lab": "S-AFF-03",
+    "text": "Put the red BBQ sauce bottle away inside the rectangular purple container."
+   },
+   {
+    "type": "S-INT",
+    "id": 2,
+    "lab": "S-INT-02",
+    "text": "Place the red bottle containing the condiment known as BBQ sauce inside the container with the purple walls."
+   },
+   {
+    "type": "S-PROP",
+    "id": 9,
+    "lab": "S-PROP-09",
+    "text": "Select the red bottle with the rounded shoulders and place it inside the purple crate with the white label."
+   },
+   {
+    "type": "S-LANG",
+    "id": 9,
+    "lab": "S-LANG-09",
+    "text": "Deposit the red BBQ sauce bottle inside the rectangular purple container."
+   },
+   {
+    "type": "S-MO",
+    "id": 8,
+    "lab": "S-MO-08",
+    "text": "Locate the red bottle behind the mug as viewed in the image and transfer it inside the container with the purple walls."
+   },
+   {
+    "type": "S-AFF",
+    "id": 19,
+    "lab": "S-AFF-19",
+    "text": "Select the red bottle of sauce for seasoning barbecued food and place it inside the crate with the white label."
+   },
+   {
+    "type": "S-INT",
+    "id": 10,
+    "lab": "S-INT-10",
+    "text": "Lift the red bottle containing a condiment of the barbecue-sauce variety, then set it down inside the open purple crate."
+   }
+  ],
+  "eval": [
+   {
+    "type": "S-PROP",
+    "id": 1,
+    "lab": "S-PROP-01",
+    "text": "Put the red bottle inside the purple crate."
+   },
+   {
+    "type": "S-PROP",
+    "id": 8,
+    "lab": "S-PROP-08",
+    "text": "Locate the red bottle with the narrow neck, then put it inside the crate with the white label."
+   },
+   {
+    "type": "S-PROP",
+    "id": 14,
+    "lab": "S-PROP-14",
+    "text": "Take hold of the red bottle with the orange cap and set it down inside the container with the purple walls."
+   },
+   {
+    "type": "S-PROP",
+    "id": 20,
+    "lab": "S-PROP-20",
+    "text": "Finish by placing the bottle with a red body and an orange cap inside the crate."
+   },
+   {
+    "type": "S-LANG",
+    "id": 1,
+    "lab": "S-LANG-01",
+    "text": "Put the red BBQ sauce bottle in the crate with the purple sides."
+   },
+   {
+    "type": "S-LANG",
+    "id": 8,
+    "lab": "S-LANG-08",
+    "text": "Lift the red BBQ sauce bottle, then lower it into the open purple container."
+   },
+   {
+    "type": "S-LANG",
+    "id": 14,
+    "lab": "S-LANG-14",
+    "text": "Move the red BBQ sauce bottle so that it rests inside the purple crate beside the red bottle in the initial image."
+   },
+   {
+    "type": "S-LANG",
+    "id": 20,
+    "lab": "S-LANG-20",
+    "text": "Finish the placement by putting the red BBQ sauce bottle inside the purple storage crate."
+   },
+   {
+    "type": "S-MO",
+    "id": 1,
+    "lab": "S-MO-01",
+    "text": "Find the red bottle to the left of the crate in the image and put it inside the purple rectangular crate."
+   },
+   {
+    "type": "S-MO",
+    "id": 9,
+    "lab": "S-MO-09",
+    "text": "Choose the red bottle beside the left side of the crate in the image and put it inside the crate with the open top."
+   },
+   {
+    "type": "S-MO",
+    "id": 14,
+    "lab": "S-MO-14",
+    "text": "Take hold of the red bottle beside the left side of the crate in the image and set it down inside the crate."
+   },
+   {
+    "type": "S-MO",
+    "id": 20,
+    "lab": "S-MO-20",
+    "text": "Locate the red bottle between the green-capped bottle and the crate in the image and finish by placing it inside the open-topped purple crate."
+   },
+   {
+    "type": "S-AFF",
+    "id": 1,
+    "lab": "S-AFF-01",
+    "text": "Put the red BBQ sauce bottle inside the crate to the right of the red bottle in the initial image for storage."
+   },
+   {
+    "type": "S-AFF",
+    "id": 8,
+    "lab": "S-AFF-08",
+    "text": "Put the red BBQ sauce bottle into storage by setting it down inside the purple crate beside the red bottle in the initial image."
+   },
+   {
+    "type": "S-AFF",
+    "id": 13,
+    "lab": "S-AFF-13",
+    "text": "Move the red bottle containing sauce for grilled food inside the open purple crate."
+   },
+   {
+    "type": "S-AFF",
+    "id": 20,
+    "lab": "S-AFF-20",
+    "text": "Lift the red bottle of sauce used as a barbecue condiment, then set it down inside the purple crate with the white label."
+   },
+   {
+    "type": "S-INT",
+    "id": 1,
+    "lab": "S-INT-01",
+    "text": "Put the red bottle of barbecue condiment inside the purple crate on the table."
+   },
+   {
+    "type": "S-INT",
+    "id": 8,
+    "lab": "S-INT-08",
+    "text": "Locate the red bottle of sauce in the barbecue category, then put it inside the crate."
+   },
+   {
+    "type": "S-INT",
+    "id": 14,
+    "lab": "S-INT-14",
+    "text": "Take hold of the red bottle containing barbecue sauce and set it down inside the open-topped purple crate."
+   },
+   {
+    "type": "S-INT",
+    "id": 20,
+    "lab": "S-INT-20",
+    "text": "Finish by placing the red bottle containing a condiment of the barbecue-sauce variety inside the rectangular purple container."
+   }
+  ],
+  "teacher": {
+   "text": "Select the red bottle with the rounded shoulders and place it inside the purple crate with the white label.",
+   "norm": "select the red bottle with the rounded shoulders and place it inside the purple crate with the white label",
+   "id": "S-PROP-09",
+   "base": 0.5,
+   "s20": NaN,
+   "ours": NaN,
+   "src": "prompt_final.md S-PROP-09",
+   "pick": {
+    "rule": "학습 10문장 중 base 16판(eval_final_pairs 프로토콜) 성공률 최고",
+    "src": "output/hard5_bootstrap/final_eval_base_train.tsv (문장당 8 에피소드)",
+    "made": "수동 집계 → data/prompt_teacher_best_train.json",
+    "caveat": "Larger 2·SE≈34pp 라 통계적 유의가 아닌 점추정 우위. 어제 같은 교체를 했을 때 롤아웃 효과는 정확히 0 이었다(31/160 동일).",
+    "prev": "data/prompt_teacher_pick.outside400.json (400문장 밖 후보, n=30~40)",
+    "made_at": "2026-09-21 15:52",
+    "changed_at": "2026-09-22 09:30",
+    "note": "Larger 만 S-LANG-03 으로. 나머지 3개는 16판 기준 1·2·5위지만 유지 — Sauce 는 1위와 1판 차, Mustard 는 n=4 라 순위 무의미(롤아웃 50→69% 8회 연속으로 확정), Bowl 은 1위."
+   },
+   "meas": {
+    "lab": "S-PROP-09",
+    "rate": "8/16",
+    "text": "Select the red bottle with the rounded shoulders and place it inside the purple crate with the white label."
+   },
+   "in_train": true
+  },
+  "train_strong": [
+   {
+    "type": "S-PROP",
+    "id": 2,
+    "lab": "S-PROP-02",
+    "text": "Place the bottle with the red body inside the open purple crate."
+   },
+   {
+    "type": "S-LANG",
+    "id": 3,
+    "lab": "S-LANG-03",
+    "text": "Move the red BBQ sauce bottle into the open-topped purple crate."
+   },
+   {
+    "type": "S-MO",
+    "id": 4,
+    "lab": "S-MO-04",
+    "text": "Pick up the red bottle beside the left side of the crate in the image and place it inside the crate to the right of the red bottle in the initial image."
+   },
+   {
+    "type": "S-AFF",
+    "id": 3,
+    "lab": "S-AFF-03",
+    "text": "Put the red BBQ sauce bottle away inside the rectangular purple container."
+   },
+   {
+    "type": "S-INT",
+    "id": 2,
+    "lab": "S-INT-02",
+    "text": "Place the red bottle containing the condiment known as BBQ sauce inside the container with the purple walls."
+   },
+   {
+    "type": "S-PROP",
+    "id": 9,
+    "lab": "S-PROP-09",
+    "text": "Select the red bottle with the rounded shoulders and place it inside the purple crate with the white label."
+   },
+   {
+    "type": "S-LANG",
+    "id": 9,
+    "lab": "S-LANG-09",
+    "text": "Deposit the red BBQ sauce bottle inside the rectangular purple container."
+   },
+   {
+    "type": "S-MO",
+    "id": 8,
+    "lab": "S-MO-08",
+    "text": "Locate the red bottle behind the mug as viewed in the image and transfer it inside the container with the purple walls."
+   },
+   {
+    "type": "S-AFF",
+    "id": 19,
+    "lab": "S-AFF-19",
+    "text": "Select the red bottle of sauce for seasoning barbecued food and place it inside the crate with the white label."
+   },
+   {
+    "type": "S-INT",
+    "id": 10,
+    "lab": "S-INT-10",
+    "text": "Lift the red bottle containing a condiment of the barbecue-sauce variety, then set it down inside the open purple crate."
+   }
+  ],
+  "train_weak": [],
+  "heldout": [
+   {
+    "type": "S-PROP",
+    "id": 1,
+    "lab": "S-PROP-01",
+    "text": "Put the red bottle inside the purple crate."
+   },
+   {
+    "type": "S-PROP",
+    "id": 8,
+    "lab": "S-PROP-08",
+    "text": "Locate the red bottle with the narrow neck, then put it inside the crate with the white label."
+   },
+   {
+    "type": "S-PROP",
+    "id": 14,
+    "lab": "S-PROP-14",
+    "text": "Take hold of the red bottle with the orange cap and set it down inside the container with the purple walls."
+   },
+   {
+    "type": "S-PROP",
+    "id": 20,
+    "lab": "S-PROP-20",
+    "text": "Finish by placing the bottle with a red body and an orange cap inside the crate."
+   },
+   {
+    "type": "S-LANG",
+    "id": 1,
+    "lab": "S-LANG-01",
+    "text": "Put the red BBQ sauce bottle in the crate with the purple sides."
+   },
+   {
+    "type": "S-LANG",
+    "id": 8,
+    "lab": "S-LANG-08",
+    "text": "Lift the red BBQ sauce bottle, then lower it into the open purple container."
+   },
+   {
+    "type": "S-LANG",
+    "id": 14,
+    "lab": "S-LANG-14",
+    "text": "Move the red BBQ sauce bottle so that it rests inside the purple crate beside the red bottle in the initial image."
+   },
+   {
+    "type": "S-LANG",
+    "id": 20,
+    "lab": "S-LANG-20",
+    "text": "Finish the placement by putting the red BBQ sauce bottle inside the purple storage crate."
+   },
+   {
+    "type": "S-MO",
+    "id": 1,
+    "lab": "S-MO-01",
+    "text": "Find the red bottle to the left of the crate in the image and put it inside the purple rectangular crate."
+   },
+   {
+    "type": "S-MO",
+    "id": 9,
+    "lab": "S-MO-09",
+    "text": "Choose the red bottle beside the left side of the crate in the image and put it inside the crate with the open top."
+   },
+   {
+    "type": "S-MO",
+    "id": 14,
+    "lab": "S-MO-14",
+    "text": "Take hold of the red bottle beside the left side of the crate in the image and set it down inside the crate."
+   },
+   {
+    "type": "S-MO",
+    "id": 20,
+    "lab": "S-MO-20",
+    "text": "Locate the red bottle between the green-capped bottle and the crate in the image and finish by placing it inside the open-topped purple crate."
+   },
+   {
+    "type": "S-AFF",
+    "id": 1,
+    "lab": "S-AFF-01",
+    "text": "Put the red BBQ sauce bottle inside the crate to the right of the red bottle in the initial image for storage."
+   },
+   {
+    "type": "S-AFF",
+    "id": 8,
+    "lab": "S-AFF-08",
+    "text": "Put the red BBQ sauce bottle into storage by setting it down inside the purple crate beside the red bottle in the initial image."
+   },
+   {
+    "type": "S-AFF",
+    "id": 13,
+    "lab": "S-AFF-13",
+    "text": "Move the red bottle containing sauce for grilled food inside the open purple crate."
+   },
+   {
+    "type": "S-AFF",
+    "id": 20,
+    "lab": "S-AFF-20",
+    "text": "Lift the red bottle of sauce used as a barbecue condiment, then set it down inside the purple crate with the white label."
+   },
+   {
+    "type": "S-INT",
+    "id": 1,
+    "lab": "S-INT-01",
+    "text": "Put the red bottle of barbecue condiment inside the purple crate on the table."
+   },
+   {
+    "type": "S-INT",
+    "id": 8,
+    "lab": "S-INT-08",
+    "text": "Locate the red bottle of sauce in the barbecue category, then put it inside the crate."
+   },
+   {
+    "type": "S-INT",
+    "id": 14,
+    "lab": "S-INT-14",
+    "text": "Take hold of the red bottle containing barbecue sauce and set it down inside the open-topped purple crate."
+   },
+   {
+    "type": "S-INT",
+    "id": 20,
+    "lab": "S-INT-20",
+    "text": "Finish by placing the red bottle containing a condiment of the barbecue-sauce variety inside the rectangular purple container."
+   }
+  ]
+ },
+ "MustardInRightBinTask": {
+  "train": [
+   {
+    "type": "S-PROP",
+    "id": 4,
+    "lab": "S-PROP-04",
+    "text": "Pick up the yellow bottle with the pointed nozzle and place it inside the right-side bin."
+   },
+   {
+    "type": "S-LANG",
+    "id": 2,
+    "lab": "S-LANG-02",
+    "text": "Place the mustard bottle inside the container on the right."
+   },
+   {
+    "type": "S-MO",
+    "id": 1,
+    "lab": "S-MO-01",
+    "text": "Find the bottle between the two bins and put it inside the open bin on the right."
+   },
+   {
+    "type": "S-AFF",
+    "id": 2,
+    "lab": "S-AFF-02",
+    "text": "Store the mustard bottle by placing it inside the bin on the right-hand side."
+   },
+   {
+    "type": "S-INT",
+    "id": 2,
+    "lab": "S-INT-02",
+    "text": "Place the bottle containing the seed-based condiment mustard inside the right-hand rectangular bin."
+   },
+   {
+    "type": "S-PROP",
+    "id": 11,
+    "lab": "S-PROP-11",
+    "text": "Move the yellow bottle from its initial position and place it inside the bin on the right-hand side."
+   },
+   {
+    "type": "S-LANG",
+    "id": 13,
+    "lab": "S-LANG-13",
+    "text": "Place the mustard bottle in the interior of the right-hand open container."
+   },
+   {
+    "type": "S-MO",
+    "id": 17,
+    "lab": "S-MO-17",
+    "text": "Select the bottle in the gap between the bins and move it so that it rests inside the grey bin on the right."
+   },
+   {
+    "type": "S-AFF",
+    "id": 13,
+    "lab": "S-AFF-13",
+    "text": "Move the mustard bottle used for dressing hot dogs inside the bin on the right."
+   },
+   {
+    "type": "S-INT",
+    "id": 9,
+    "lab": "S-INT-09",
+    "text": "Select the bottle holding a condiment derived from mustard seeds and place it inside the right-hand bin."
+   }
+  ],
+  "eval": [
+   {
+    "type": "S-PROP",
+    "id": 1,
+    "lab": "S-PROP-01",
+    "text": "Put the yellow bottle inside the right-hand bin."
+   },
+   {
+    "type": "S-PROP",
+    "id": 8,
+    "lab": "S-PROP-08",
+    "text": "Locate the bottle with a yellow body and a yellow nozzle, then put it inside the rectangular bin on the right."
+   },
+   {
+    "type": "S-PROP",
+    "id": 14,
+    "lab": "S-PROP-14",
+    "text": "Take hold of the yellow bottle with the pointed nozzle and set it down inside the right-hand rectangular bin."
+   },
+   {
+    "type": "S-PROP",
+    "id": 20,
+    "lab": "S-PROP-20",
+    "text": "Finish by placing the bottle with the bright yellow body inside the open-topped bin on the right."
+   },
+   {
+    "type": "S-LANG",
+    "id": 1,
+    "lab": "S-LANG-01",
+    "text": "Put the mustard bottle in the right-side bin."
+   },
+   {
+    "type": "S-LANG",
+    "id": 8,
+    "lab": "S-LANG-08",
+    "text": "Lift the mustard bottle, then lower it into the bin on the right-hand side."
+   },
+   {
+    "type": "S-LANG",
+    "id": 14,
+    "lab": "S-LANG-14",
+    "text": "Move the mustard bottle so that it rests inside the bin occupying the right-hand position."
+   },
+   {
+    "type": "S-LANG",
+    "id": 20,
+    "lab": "S-LANG-20",
+    "text": "Finish the placement by putting the mustard bottle inside the grey bin on the right."
+   },
+   {
+    "type": "S-MO",
+    "id": 2,
+    "lab": "S-MO-02",
+    "text": "Locate the bottle in the gap between the bins, then place it inside the rectangular bin on the right."
+   },
+   {
+    "type": "S-MO",
+    "id": 8,
+    "lab": "S-MO-08",
+    "text": "Locate the bottle flanked by the two bins and transfer it inside the right-hand rectangular bin."
+   },
+   {
+    "type": "S-MO",
+    "id": 13,
+    "lab": "S-MO-13",
+    "text": "Locate the bottle flanked by the two bins; pick it up and place it inside the right-hand storage bin."
+   },
+   {
+    "type": "S-MO",
+    "id": 20,
+    "lab": "S-MO-20",
+    "text": "Locate the bottle standing between the two grey bins and finish by placing it inside the right-hand grey bin."
+   },
+   {
+    "type": "S-AFF",
+    "id": 1,
+    "lab": "S-AFF-01",
+    "text": "Put the mustard bottle inside the right bin for storage."
+   },
+   {
+    "type": "S-AFF",
+    "id": 8,
+    "lab": "S-AFF-08",
+    "text": "Put the mustard bottle into storage by setting it down inside the bin occupying the right-hand position."
+   },
+   {
+    "type": "S-AFF",
+    "id": 14,
+    "lab": "S-AFF-14",
+    "text": "Pick up the bottle of mustard used as a sandwich topping and place it inside the grey bin on the right."
+   },
+   {
+    "type": "S-AFF",
+    "id": 20,
+    "lab": "S-AFF-20",
+    "text": "Lift the mustard bottle used to season food, then set it down inside the grey container on the right."
+   },
+   {
+    "type": "S-INT",
+    "id": 1,
+    "lab": "S-INT-01",
+    "text": "Put the bottle of condiment made from mustard seeds inside the open grey bin on the right."
+   },
+   {
+    "type": "S-INT",
+    "id": 8,
+    "lab": "S-INT-08",
+    "text": "Locate the bottle of prepared mustard, then put it inside the open-topped bin on the right."
+   },
+   {
+    "type": "S-INT",
+    "id": 14,
+    "lab": "S-INT-14",
+    "text": "Take hold of the bottle holding a condiment derived from mustard seeds and set it down inside the right-hand grey bin."
+   },
+   {
+    "type": "S-INT",
+    "id": 20,
+    "lab": "S-INT-20",
+    "text": "Finish by placing the bottle containing mustard as a prepared condiment inside the right-hand container."
+   }
+  ],
+  "teacher": {
+   "text": "Place the mustard bottle inside the container on the right.",
+   "norm": "place the mustard bottle inside the container on the right",
+   "id": "S-LANG-02",
+   "base": 0.25,
+   "s20": NaN,
+   "ours": NaN,
+   "src": "prompt_final.md S-LANG-02",
+   "pick": {
+    "rule": "학습 10문장 중 base 16판(eval_final_pairs 프로토콜) 성공률 최고",
+    "src": "output/hard5_bootstrap/final_eval_base_train.tsv (문장당 8 에피소드)",
+    "made": "수동 집계 → data/prompt_teacher_best_train.json",
+    "caveat": "Larger 2·SE≈34pp 라 통계적 유의가 아닌 점추정 우위. 어제 같은 교체를 했을 때 롤아웃 효과는 정확히 0 이었다(31/160 동일).",
+    "prev": "data/prompt_teacher_pick.outside400.json (400문장 밖 후보, n=30~40)",
+    "made_at": "2026-09-21 15:52",
+    "changed_at": "2026-09-22 09:30",
+    "note": "Larger 만 S-LANG-03 으로. 나머지 3개는 16판 기준 1·2·5위지만 유지 — Sauce 는 1위와 1판 차, Mustard 는 n=4 라 순위 무의미(롤아웃 50→69% 8회 연속으로 확정), Bowl 은 1위."
+   },
+   "meas": {
+    "lab": "S-LANG-02",
+    "rate": "1/4",
+    "text": "Place the mustard bottle inside the container on the right."
+   },
+   "in_train": true
+  },
+  "train_strong": [
+   {
+    "type": "S-PROP",
+    "id": 4,
+    "lab": "S-PROP-04",
+    "text": "Pick up the yellow bottle with the pointed nozzle and place it inside the right-side bin."
+   },
+   {
+    "type": "S-LANG",
+    "id": 2,
+    "lab": "S-LANG-02",
+    "text": "Place the mustard bottle inside the container on the right."
+   },
+   {
+    "type": "S-MO",
+    "id": 1,
+    "lab": "S-MO-01",
+    "text": "Find the bottle between the two bins and put it inside the open bin on the right."
+   },
+   {
+    "type": "S-AFF",
+    "id": 2,
+    "lab": "S-AFF-02",
+    "text": "Store the mustard bottle by placing it inside the bin on the right-hand side."
+   },
+   {
+    "type": "S-INT",
+    "id": 2,
+    "lab": "S-INT-02",
+    "text": "Place the bottle containing the seed-based condiment mustard inside the right-hand rectangular bin."
+   },
+   {
+    "type": "S-PROP",
+    "id": 11,
+    "lab": "S-PROP-11",
+    "text": "Move the yellow bottle from its initial position and place it inside the bin on the right-hand side."
+   },
+   {
+    "type": "S-LANG",
+    "id": 13,
+    "lab": "S-LANG-13",
+    "text": "Place the mustard bottle in the interior of the right-hand open container."
+   },
+   {
+    "type": "S-MO",
+    "id": 17,
+    "lab": "S-MO-17",
+    "text": "Select the bottle in the gap between the bins and move it so that it rests inside the grey bin on the right."
+   },
+   {
+    "type": "S-AFF",
+    "id": 13,
+    "lab": "S-AFF-13",
+    "text": "Move the mustard bottle used for dressing hot dogs inside the bin on the right."
+   },
+   {
+    "type": "S-INT",
+    "id": 9,
+    "lab": "S-INT-09",
+    "text": "Select the bottle holding a condiment derived from mustard seeds and place it inside the right-hand bin."
+   }
+  ],
+  "train_weak": [],
+  "heldout": [
+   {
+    "type": "S-PROP",
+    "id": 1,
+    "lab": "S-PROP-01",
+    "text": "Put the yellow bottle inside the right-hand bin."
+   },
+   {
+    "type": "S-PROP",
+    "id": 8,
+    "lab": "S-PROP-08",
+    "text": "Locate the bottle with a yellow body and a yellow nozzle, then put it inside the rectangular bin on the right."
+   },
+   {
+    "type": "S-PROP",
+    "id": 14,
+    "lab": "S-PROP-14",
+    "text": "Take hold of the yellow bottle with the pointed nozzle and set it down inside the right-hand rectangular bin."
+   },
+   {
+    "type": "S-PROP",
+    "id": 20,
+    "lab": "S-PROP-20",
+    "text": "Finish by placing the bottle with the bright yellow body inside the open-topped bin on the right."
+   },
+   {
+    "type": "S-LANG",
+    "id": 1,
+    "lab": "S-LANG-01",
+    "text": "Put the mustard bottle in the right-side bin."
+   },
+   {
+    "type": "S-LANG",
+    "id": 8,
+    "lab": "S-LANG-08",
+    "text": "Lift the mustard bottle, then lower it into the bin on the right-hand side."
+   },
+   {
+    "type": "S-LANG",
+    "id": 14,
+    "lab": "S-LANG-14",
+    "text": "Move the mustard bottle so that it rests inside the bin occupying the right-hand position."
+   },
+   {
+    "type": "S-LANG",
+    "id": 20,
+    "lab": "S-LANG-20",
+    "text": "Finish the placement by putting the mustard bottle inside the grey bin on the right."
+   },
+   {
+    "type": "S-MO",
+    "id": 2,
+    "lab": "S-MO-02",
+    "text": "Locate the bottle in the gap between the bins, then place it inside the rectangular bin on the right."
+   },
+   {
+    "type": "S-MO",
+    "id": 8,
+    "lab": "S-MO-08",
+    "text": "Locate the bottle flanked by the two bins and transfer it inside the right-hand rectangular bin."
+   },
+   {
+    "type": "S-MO",
+    "id": 13,
+    "lab": "S-MO-13",
+    "text": "Locate the bottle flanked by the two bins; pick it up and place it inside the right-hand storage bin."
+   },
+   {
+    "type": "S-MO",
+    "id": 20,
+    "lab": "S-MO-20",
+    "text": "Locate the bottle standing between the two grey bins and finish by placing it inside the right-hand grey bin."
+   },
+   {
+    "type": "S-AFF",
+    "id": 1,
+    "lab": "S-AFF-01",
+    "text": "Put the mustard bottle inside the right bin for storage."
+   },
+   {
+    "type": "S-AFF",
+    "id": 8,
+    "lab": "S-AFF-08",
+    "text": "Put the mustard bottle into storage by setting it down inside the bin occupying the right-hand position."
+   },
+   {
+    "type": "S-AFF",
+    "id": 14,
+    "lab": "S-AFF-14",
+    "text": "Pick up the bottle of mustard used as a sandwich topping and place it inside the grey bin on the right."
+   },
+   {
+    "type": "S-AFF",
+    "id": 20,
+    "lab": "S-AFF-20",
+    "text": "Lift the mustard bottle used to season food, then set it down inside the grey container on the right."
+   },
+   {
+    "type": "S-INT",
+    "id": 1,
+    "lab": "S-INT-01",
+    "text": "Put the bottle of condiment made from mustard seeds inside the open grey bin on the right."
+   },
+   {
+    "type": "S-INT",
+    "id": 8,
+    "lab": "S-INT-08",
+    "text": "Locate the bottle of prepared mustard, then put it inside the open-topped bin on the right."
+   },
+   {
+    "type": "S-INT",
+    "id": 14,
+    "lab": "S-INT-14",
+    "text": "Take hold of the bottle holding a condiment derived from mustard seeds and set it down inside the right-hand grey bin."
+   },
+   {
+    "type": "S-INT",
+    "id": 20,
+    "lab": "S-INT-20",
+    "text": "Finish by placing the bottle containing mustard as a prepared condiment inside the right-hand container."
+   }
+  ]
+ },
+ "LargerObjectRaisinBoxInBinTask": {
+  "train": [
+   {
+    "type": "S-PROP",
+    "id": 9,
+    "lab": "S-PROP-09",
+    "text": "Select the raisin box that is larger than the other package and place it inside the grey receptacle."
+   },
+   {
+    "type": "S-LANG",
+    "id": 3,
+    "lab": "S-LANG-03",
+    "text": "Move the raisin box into the grey storage bin."
+   },
+   {
+    "type": "S-MO",
+    "id": 1,
+    "lab": "S-MO-01",
+    "text": "Find the larger raisin box to the right of the smaller package in the image and put it inside the open-topped grey container."
+   },
+   {
+    "type": "S-AFF",
+    "id": 6,
+    "lab": "S-AFF-06",
+    "text": "Move the raisin box inside the bin with the rounded corners to put it away."
+   },
+   {
+    "type": "S-INT",
+    "id": 4,
+    "lab": "S-INT-04",
+    "text": "Pick up the larger box containing grapes preserved by drying and place it inside the grey bin with the open top."
+   },
+   {
+    "type": "S-PROP",
+    "id": 14,
+    "lab": "S-PROP-14",
+    "text": "Take hold of the larger rectangular raisin box and set it down inside the grey bin on the table."
+   },
+   {
+    "type": "S-LANG",
+    "id": 15,
+    "lab": "S-LANG-15",
+    "text": "Set the raisin box inside the grey bin with the rounded rim and release it."
+   },
+   {
+    "type": "S-MO",
+    "id": 6,
+    "lab": "S-MO-06",
+    "text": "Select the larger raisin box to the right of the smaller package in the image, then set it down inside the bin with the grey sides."
+   },
+   {
+    "type": "S-AFF",
+    "id": 14,
+    "lab": "S-AFF-14",
+    "text": "Pick up the raisin box holding fruit to eat as a snack and place it inside the grey container."
+   },
+   {
+    "type": "S-INT",
+    "id": 15,
+    "lab": "S-INT-15",
+    "text": "Please pick up the larger box containing raisins from the dried-fruit category and put it inside the open-topped grey container."
+   }
+  ],
+  "eval": [
+   {
+    "type": "S-PROP",
+    "id": 1,
+    "lab": "S-PROP-01",
+    "text": "Put the raisin box inside the grey bin."
+   },
+   {
+    "type": "S-PROP",
+    "id": 7,
+    "lab": "S-PROP-07",
+    "text": "Please place the larger raisin box with the grape picture inside the open-topped grey container."
+   },
+   {
+    "type": "S-PROP",
+    "id": 13,
+    "lab": "S-PROP-13",
+    "text": "Identify the raisin box with the larger overall size, then place it inside the open grey container."
+   },
+   {
+    "type": "S-PROP",
+    "id": 20,
+    "lab": "S-PROP-20",
+    "text": "Finish by placing the larger raisin box with the multicolored label inside the bin in front of the two packages in the initial image."
+   },
+   {
+    "type": "S-LANG",
+    "id": 1,
+    "lab": "S-LANG-01",
+    "text": "Put the raisin box in the open grey bin."
+   },
+   {
+    "type": "S-LANG",
+    "id": 8,
+    "lab": "S-LANG-08",
+    "text": "Lift the raisin box, then lower it into the grey rectangular container."
+   },
+   {
+    "type": "S-LANG",
+    "id": 13,
+    "lab": "S-LANG-13",
+    "text": "Place the raisin box in the interior of the grey bin with the open top."
+   },
+   {
+    "type": "S-LANG",
+    "id": 20,
+    "lab": "S-LANG-20",
+    "text": "Finish the placement by putting the raisin box inside the grey container."
+   },
+   {
+    "type": "S-MO",
+    "id": 2,
+    "lab": "S-MO-02",
+    "text": "Locate the larger raisin box behind the grey bin as viewed in the image, then place it inside the wide grey bin."
+   },
+   {
+    "type": "S-MO",
+    "id": 9,
+    "lab": "S-MO-09",
+    "text": "Choose the larger raisin box to the right of the other package in the image and put it inside the bin with the rounded corners."
+   },
+   {
+    "type": "S-MO",
+    "id": 14,
+    "lab": "S-MO-14",
+    "text": "Take hold of the larger raisin box to the right of the other package in the image and set it down inside the bin in front of the two packages in the initial image."
+   },
+   {
+    "type": "S-MO",
+    "id": 20,
+    "lab": "S-MO-20",
+    "text": "Locate the larger raisin box on the far side of the grey bin as viewed in the image and finish by placing it inside the grey storage bin."
+   },
+   {
+    "type": "S-AFF",
+    "id": 1,
+    "lab": "S-AFF-01",
+    "text": "Put the raisin box inside the grey bin in front of the packages in the initial image for storage."
+   },
+   {
+    "type": "S-AFF",
+    "id": 8,
+    "lab": "S-AFF-08",
+    "text": "Put the raisin box into storage by setting it down inside the grey container in the foreground of the image."
+   },
+   {
+    "type": "S-AFF",
+    "id": 13,
+    "lab": "S-AFF-13",
+    "text": "Move the raisin box used to package dried fruit inside the gray bin."
+   },
+   {
+    "type": "S-AFF",
+    "id": 20,
+    "lab": "S-AFF-20",
+    "text": "Lift the larger box used to contain dried-fruit snacks, then set it down inside the grey receptacle."
+   },
+   {
+    "type": "S-INT",
+    "id": 1,
+    "lab": "S-INT-01",
+    "text": "Put the larger box containing dried grapes inside the open grey container."
+   },
+   {
+    "type": "S-INT",
+    "id": 8,
+    "lab": "S-INT-08",
+    "text": "Locate the larger box containing fruit in the dried-grape category, then put it inside the bin in front of the two packages in the initial image."
+   },
+   {
+    "type": "S-INT",
+    "id": 13,
+    "lab": "S-INT-13",
+    "text": "Identify the larger box containing fruit in the dried-grape category, then place it inside the rectangular grey bin."
+   },
+   {
+    "type": "S-INT",
+    "id": 20,
+    "lab": "S-INT-20",
+    "text": "Finish by placing the larger box containing raisins from the dried-fruit category inside the bin with the grey sides."
+   }
+  ],
+  "teacher": {
+   "text": "Move the raisin box into the grey storage bin.",
+   "norm": "move the raisin box into the grey storage bin",
+   "id": "S-LANG-03",
+   "base": 0.5,
+   "s20": NaN,
+   "ours": NaN,
+   "src": "prompt_final.md S-LANG-03",
+   "pick": {
+    "rule": "학습 10문장 중 base 16판(eval_final_pairs 프로토콜) 성공률 최고",
+    "src": "output/hard5_bootstrap/final_eval_base_train.tsv (문장당 8 에피소드)",
+    "made": "수동 집계 → data/prompt_teacher_best_train.json",
+    "caveat": "Larger 2·SE≈34pp 라 통계적 유의가 아닌 점추정 우위. 어제 같은 교체를 했을 때 롤아웃 효과는 정확히 0 이었다(31/160 동일).",
+    "prev": "data/prompt_teacher_pick.outside400.json (400문장 밖 후보, n=30~40)",
+    "made_at": "2026-09-21 15:52",
+    "changed_at": "2026-09-22 09:30",
+    "note": "Larger 만 S-LANG-03 으로. 나머지 3개는 16판 기준 1·2·5위지만 유지 — Sauce 는 1위와 1판 차, Mustard 는 n=4 라 순위 무의미(롤아웃 50→69% 8회 연속으로 확정), Bowl 은 1위."
+   },
+   "meas": {
+    "lab": "S-LANG-03",
+    "rate": "8/16",
+    "text": "Move the raisin box into the grey storage bin."
+   },
+   "in_train": true
+  },
+  "train_strong": [
+   {
+    "type": "S-PROP",
+    "id": 9,
+    "lab": "S-PROP-09",
+    "text": "Select the raisin box that is larger than the other package and place it inside the grey receptacle."
+   },
+   {
+    "type": "S-LANG",
+    "id": 3,
+    "lab": "S-LANG-03",
+    "text": "Move the raisin box into the grey storage bin."
+   },
+   {
+    "type": "S-MO",
+    "id": 1,
+    "lab": "S-MO-01",
+    "text": "Find the larger raisin box to the right of the smaller package in the image and put it inside the open-topped grey container."
+   },
+   {
+    "type": "S-AFF",
+    "id": 6,
+    "lab": "S-AFF-06",
+    "text": "Move the raisin box inside the bin with the rounded corners to put it away."
+   },
+   {
+    "type": "S-INT",
+    "id": 4,
+    "lab": "S-INT-04",
+    "text": "Pick up the larger box containing grapes preserved by drying and place it inside the grey bin with the open top."
+   },
+   {
+    "type": "S-PROP",
+    "id": 14,
+    "lab": "S-PROP-14",
+    "text": "Take hold of the larger rectangular raisin box and set it down inside the grey bin on the table."
+   },
+   {
+    "type": "S-LANG",
+    "id": 15,
+    "lab": "S-LANG-15",
+    "text": "Set the raisin box inside the grey bin with the rounded rim and release it."
+   },
+   {
+    "type": "S-MO",
+    "id": 6,
+    "lab": "S-MO-06",
+    "text": "Select the larger raisin box to the right of the smaller package in the image, then set it down inside the bin with the grey sides."
+   },
+   {
+    "type": "S-AFF",
+    "id": 14,
+    "lab": "S-AFF-14",
+    "text": "Pick up the raisin box holding fruit to eat as a snack and place it inside the grey container."
+   },
+   {
+    "type": "S-INT",
+    "id": 15,
+    "lab": "S-INT-15",
+    "text": "Please pick up the larger box containing raisins from the dried-fruit category and put it inside the open-topped grey container."
+   }
+  ],
+  "train_weak": [],
+  "heldout": [
+   {
+    "type": "S-PROP",
+    "id": 1,
+    "lab": "S-PROP-01",
+    "text": "Put the raisin box inside the grey bin."
+   },
+   {
+    "type": "S-PROP",
+    "id": 7,
+    "lab": "S-PROP-07",
+    "text": "Please place the larger raisin box with the grape picture inside the open-topped grey container."
+   },
+   {
+    "type": "S-PROP",
+    "id": 13,
+    "lab": "S-PROP-13",
+    "text": "Identify the raisin box with the larger overall size, then place it inside the open grey container."
+   },
+   {
+    "type": "S-PROP",
+    "id": 20,
+    "lab": "S-PROP-20",
+    "text": "Finish by placing the larger raisin box with the multicolored label inside the bin in front of the two packages in the initial image."
+   },
+   {
+    "type": "S-LANG",
+    "id": 1,
+    "lab": "S-LANG-01",
+    "text": "Put the raisin box in the open grey bin."
+   },
+   {
+    "type": "S-LANG",
+    "id": 8,
+    "lab": "S-LANG-08",
+    "text": "Lift the raisin box, then lower it into the grey rectangular container."
+   },
+   {
+    "type": "S-LANG",
+    "id": 13,
+    "lab": "S-LANG-13",
+    "text": "Place the raisin box in the interior of the grey bin with the open top."
+   },
+   {
+    "type": "S-LANG",
+    "id": 20,
+    "lab": "S-LANG-20",
+    "text": "Finish the placement by putting the raisin box inside the grey container."
+   },
+   {
+    "type": "S-MO",
+    "id": 2,
+    "lab": "S-MO-02",
+    "text": "Locate the larger raisin box behind the grey bin as viewed in the image, then place it inside the wide grey bin."
+   },
+   {
+    "type": "S-MO",
+    "id": 9,
+    "lab": "S-MO-09",
+    "text": "Choose the larger raisin box to the right of the other package in the image and put it inside the bin with the rounded corners."
+   },
+   {
+    "type": "S-MO",
+    "id": 14,
+    "lab": "S-MO-14",
+    "text": "Take hold of the larger raisin box to the right of the other package in the image and set it down inside the bin in front of the two packages in the initial image."
+   },
+   {
+    "type": "S-MO",
+    "id": 20,
+    "lab": "S-MO-20",
+    "text": "Locate the larger raisin box on the far side of the grey bin as viewed in the image and finish by placing it inside the grey storage bin."
+   },
+   {
+    "type": "S-AFF",
+    "id": 1,
+    "lab": "S-AFF-01",
+    "text": "Put the raisin box inside the grey bin in front of the packages in the initial image for storage."
+   },
+   {
+    "type": "S-AFF",
+    "id": 8,
+    "lab": "S-AFF-08",
+    "text": "Put the raisin box into storage by setting it down inside the grey container in the foreground of the image."
+   },
+   {
+    "type": "S-AFF",
+    "id": 13,
+    "lab": "S-AFF-13",
+    "text": "Move the raisin box used to package dried fruit inside the gray bin."
+   },
+   {
+    "type": "S-AFF",
+    "id": 20,
+    "lab": "S-AFF-20",
+    "text": "Lift the larger box used to contain dried-fruit snacks, then set it down inside the grey receptacle."
+   },
+   {
+    "type": "S-INT",
+    "id": 1,
+    "lab": "S-INT-01",
+    "text": "Put the larger box containing dried grapes inside the open grey container."
+   },
+   {
+    "type": "S-INT",
+    "id": 8,
+    "lab": "S-INT-08",
+    "text": "Locate the larger box containing fruit in the dried-grape category, then put it inside the bin in front of the two packages in the initial image."
+   },
+   {
+    "type": "S-INT",
+    "id": 13,
+    "lab": "S-INT-13",
+    "text": "Identify the larger box containing fruit in the dried-grape category, then place it inside the rectangular grey bin."
+   },
+   {
+    "type": "S-INT",
+    "id": 20,
+    "lab": "S-INT-20",
+    "text": "Finish by placing the larger box containing raisins from the dried-fruit category inside the bin with the grey sides."
+   }
+  ]
+ },
+ "BowlStackingLeftOnRightTask": {
+  "train": [
+   {
+    "type": "S-PROP",
+    "id": 1,
+    "lab": "S-PROP-01",
+    "text": "Put the red bowl on the left on top of the right bowl."
+   },
+   {
+    "type": "S-LANG",
+    "id": 3,
+    "lab": "S-LANG-03",
+    "text": "Put the left bowl atop the right-side bowl."
+   },
+   {
+    "type": "S-MO",
+    "id": 8,
+    "lab": "S-MO-08",
+    "text": "Lift the bowl on the robot's left and lower it onto the bowl on the robot's right."
+   },
+   {
+    "type": "S-AFF",
+    "id": 5,
+    "lab": "S-AFF-05",
+    "text": "Make a stack for storage by putting the left bowl on top of the right bowl with the red interior."
+   },
+   {
+    "type": "S-INT",
+    "id": 5,
+    "lab": "S-INT-05",
+    "text": "Take the left container classified as a bowl and put it on top of the bowl initially on the robot's right."
+   },
+   {
+    "type": "S-PROP",
+    "id": 11,
+    "lab": "S-PROP-11",
+    "text": "Move the red bowl on the left from its initial position and place it on top of the red bowl to the right of the robot."
+   },
+   {
+    "type": "S-LANG",
+    "id": 9,
+    "lab": "S-LANG-09",
+    "text": "Please stack the left bowl on top of the bowl on the right-hand side."
+   },
+   {
+    "type": "S-MO",
+    "id": 15,
+    "lab": "S-MO-15",
+    "text": "Please pick up the bowl whose initial position is left of the other bowl and put it on top of the right bowl."
+   },
+   {
+    "type": "S-AFF",
+    "id": 15,
+    "lab": "S-AFF-15",
+    "text": "Take the left bowl used for holding a portion of food and put it on top of the red bowl on the right."
+   },
+   {
+    "type": "S-INT",
+    "id": 14,
+    "lab": "S-INT-14",
+    "text": "Take hold of the left item of dishware that is a bowl and set it down on top of the right-side bowl."
+   }
+  ],
+  "eval": [
+   {
+    "type": "S-PROP",
+    "id": 2,
+    "lab": "S-PROP-02",
+    "text": "Place the left bowl with the red exterior on top of the bowl on the right."
+   },
+   {
+    "type": "S-PROP",
+    "id": 8,
+    "lab": "S-PROP-08",
+    "text": "Locate the left bowl with the curved sides, then put it on top of the right-hand red bowl."
+   },
+   {
+    "type": "S-PROP",
+    "id": 14,
+    "lab": "S-PROP-14",
+    "text": "Take hold of the left bowl with the red interior and set it down on top of the right bowl with the red interior."
+   },
+   {
+    "type": "S-PROP",
+    "id": 20,
+    "lab": "S-PROP-20",
+    "text": "Finish by placing the left bowl with the open top and red interior on top of the right bowl that will form the base of the stack."
+   },
+   {
+    "type": "S-LANG",
+    "id": 1,
+    "lab": "S-LANG-01",
+    "text": "Stack the left bowl on the red bowl on the right."
+   },
+   {
+    "type": "S-LANG",
+    "id": 8,
+    "lab": "S-LANG-08",
+    "text": "Take the left bowl and place it atop the red bowl to the right of the robot."
+   },
+   {
+    "type": "S-LANG",
+    "id": 14,
+    "lab": "S-LANG-14",
+    "text": "Build a stack by placing the left bowl on the bowl initially on the robot's right."
+   },
+   {
+    "type": "S-LANG",
+    "id": 20,
+    "lab": "S-LANG-20",
+    "text": "Complete the stack by putting the left bowl on top of the right-hand bowl."
+   },
+   {
+    "type": "S-MO",
+    "id": 1,
+    "lab": "S-MO-01",
+    "text": "Find the bowl initially to the left of the other bowl and put it on top of the bowl at the right-hand position."
+   },
+   {
+    "type": "S-MO",
+    "id": 7,
+    "lab": "S-MO-07",
+    "text": "Please find the bowl that starts to the left of the right bowl and place it on top of the bowl that starts on the right."
+   },
+   {
+    "type": "S-MO",
+    "id": 13,
+    "lab": "S-MO-13",
+    "text": "Locate the bowl on the left side of the pair; pick it up and place it on top of the red, round bowl on the right."
+   },
+   {
+    "type": "S-MO",
+    "id": 20,
+    "lab": "S-MO-20",
+    "text": "Locate the bowl whose initial position is left of the other bowl and finish by placing it on top of the right-side bowl."
+   },
+   {
+    "type": "S-AFF",
+    "id": 1,
+    "lab": "S-AFF-01",
+    "text": "To save space, stack the left bowl on top of the bowl initially to the right of the left bowl."
+   },
+   {
+    "type": "S-AFF",
+    "id": 8,
+    "lab": "S-AFF-08",
+    "text": "Place the left bowl on top of the bowl initially on the robot's right to create a compact arrangement."
+   },
+   {
+    "type": "S-AFF",
+    "id": 13,
+    "lab": "S-AFF-13",
+    "text": "Move the left bowl used as a food container on top of the bowl on the right."
+   },
+   {
+    "type": "S-AFF",
+    "id": 20,
+    "lab": "S-AFF-20",
+    "text": "Lift the left bowl used for holding a portion of food, then set it down on top of the round bowl on the right."
+   },
+   {
+    "type": "S-INT",
+    "id": 1,
+    "lab": "S-INT-01",
+    "text": "Put the left dish in the bowl category on top of the bowl that starts on the right."
+   },
+   {
+    "type": "S-INT",
+    "id": 8,
+    "lab": "S-INT-08",
+    "text": "Locate the left bowl-shaped vessel, then put it on top of the right bowl that will form the base of the stack."
+   },
+   {
+    "type": "S-INT",
+    "id": 13,
+    "lab": "S-INT-13",
+    "text": "Identify the left bowl-shaped vessel, then place it on top of the bowl on the robot's right."
+   },
+   {
+    "type": "S-INT",
+    "id": 20,
+    "lab": "S-INT-20",
+    "text": "Finish by placing the left container classified as a bowl on top of the bowl on the right-hand side."
+   }
+  ],
+  "teacher": {
+   "text": "Please stack the left bowl on top of the bowl on the right-hand side.",
+   "norm": "please stack the left bowl on top of the bowl on the right-hand side",
+   "id": "S-LANG-09",
+   "base": 0.3125,
+   "s20": NaN,
+   "ours": NaN,
+   "src": "prompt_final.md S-LANG-09",
+   "pick": {
+    "rule": "학습 10문장 중 base 16판(eval_final_pairs 프로토콜) 성공률 최고",
+    "src": "output/hard5_bootstrap/final_eval_base_train.tsv (문장당 8 에피소드)",
+    "made": "수동 집계 → data/prompt_teacher_best_train.json",
+    "caveat": "Larger 2·SE≈34pp 라 통계적 유의가 아닌 점추정 우위. 어제 같은 교체를 했을 때 롤아웃 효과는 정확히 0 이었다(31/160 동일).",
+    "prev": "data/prompt_teacher_pick.outside400.json (400문장 밖 후보, n=30~40)",
+    "made_at": "2026-09-21 15:52",
+    "changed_at": "2026-09-22 09:30",
+    "note": "Larger 만 S-LANG-03 으로. 나머지 3개는 16판 기준 1·2·5위지만 유지 — Sauce 는 1위와 1판 차, Mustard 는 n=4 라 순위 무의미(롤아웃 50→69% 8회 연속으로 확정), Bowl 은 1위."
+   },
+   "meas": {
+    "lab": "S-LANG-09",
+    "rate": "5/16",
+    "text": "Please stack the left bowl on top of the bowl on the right-hand side."
+   },
+   "in_train": true
+  },
+  "train_strong": [
+   {
+    "type": "S-PROP",
+    "id": 1,
+    "lab": "S-PROP-01",
+    "text": "Put the red bowl on the left on top of the right bowl."
+   },
+   {
+    "type": "S-LANG",
+    "id": 3,
+    "lab": "S-LANG-03",
+    "text": "Put the left bowl atop the right-side bowl."
+   },
+   {
+    "type": "S-MO",
+    "id": 8,
+    "lab": "S-MO-08",
+    "text": "Lift the bowl on the robot's left and lower it onto the bowl on the robot's right."
+   },
+   {
+    "type": "S-AFF",
+    "id": 5,
+    "lab": "S-AFF-05",
+    "text": "Make a stack for storage by putting the left bowl on top of the right bowl with the red interior."
+   },
+   {
+    "type": "S-INT",
+    "id": 5,
+    "lab": "S-INT-05",
+    "text": "Take the left container classified as a bowl and put it on top of the bowl initially on the robot's right."
+   },
+   {
+    "type": "S-PROP",
+    "id": 11,
+    "lab": "S-PROP-11",
+    "text": "Move the red bowl on the left from its initial position and place it on top of the red bowl to the right of the robot."
+   },
+   {
+    "type": "S-LANG",
+    "id": 9,
+    "lab": "S-LANG-09",
+    "text": "Please stack the left bowl on top of the bowl on the right-hand side."
+   },
+   {
+    "type": "S-MO",
+    "id": 15,
+    "lab": "S-MO-15",
+    "text": "Please pick up the bowl whose initial position is left of the other bowl and put it on top of the right bowl."
+   },
+   {
+    "type": "S-AFF",
+    "id": 15,
+    "lab": "S-AFF-15",
+    "text": "Take the left bowl used for holding a portion of food and put it on top of the red bowl on the right."
+   },
+   {
+    "type": "S-INT",
+    "id": 14,
+    "lab": "S-INT-14",
+    "text": "Take hold of the left item of dishware that is a bowl and set it down on top of the right-side bowl."
+   }
+  ],
+  "train_weak": [],
+  "heldout": [
+   {
+    "type": "S-PROP",
+    "id": 2,
+    "lab": "S-PROP-02",
+    "text": "Place the left bowl with the red exterior on top of the bowl on the right."
+   },
+   {
+    "type": "S-PROP",
+    "id": 8,
+    "lab": "S-PROP-08",
+    "text": "Locate the left bowl with the curved sides, then put it on top of the right-hand red bowl."
+   },
+   {
+    "type": "S-PROP",
+    "id": 14,
+    "lab": "S-PROP-14",
+    "text": "Take hold of the left bowl with the red interior and set it down on top of the right bowl with the red interior."
+   },
+   {
+    "type": "S-PROP",
+    "id": 20,
+    "lab": "S-PROP-20",
+    "text": "Finish by placing the left bowl with the open top and red interior on top of the right bowl that will form the base of the stack."
+   },
+   {
+    "type": "S-LANG",
+    "id": 1,
+    "lab": "S-LANG-01",
+    "text": "Stack the left bowl on the red bowl on the right."
+   },
+   {
+    "type": "S-LANG",
+    "id": 8,
+    "lab": "S-LANG-08",
+    "text": "Take the left bowl and place it atop the red bowl to the right of the robot."
+   },
+   {
+    "type": "S-LANG",
+    "id": 14,
+    "lab": "S-LANG-14",
+    "text": "Build a stack by placing the left bowl on the bowl initially on the robot's right."
+   },
+   {
+    "type": "S-LANG",
+    "id": 20,
+    "lab": "S-LANG-20",
+    "text": "Complete the stack by putting the left bowl on top of the right-hand bowl."
+   },
+   {
+    "type": "S-MO",
+    "id": 1,
+    "lab": "S-MO-01",
+    "text": "Find the bowl initially to the left of the other bowl and put it on top of the bowl at the right-hand position."
+   },
+   {
+    "type": "S-MO",
+    "id": 7,
+    "lab": "S-MO-07",
+    "text": "Please find the bowl that starts to the left of the right bowl and place it on top of the bowl that starts on the right."
+   },
+   {
+    "type": "S-MO",
+    "id": 13,
+    "lab": "S-MO-13",
+    "text": "Locate the bowl on the left side of the pair; pick it up and place it on top of the red, round bowl on the right."
+   },
+   {
+    "type": "S-MO",
+    "id": 20,
+    "lab": "S-MO-20",
+    "text": "Locate the bowl whose initial position is left of the other bowl and finish by placing it on top of the right-side bowl."
+   },
+   {
+    "type": "S-AFF",
+    "id": 1,
+    "lab": "S-AFF-01",
+    "text": "To save space, stack the left bowl on top of the bowl initially to the right of the left bowl."
+   },
+   {
+    "type": "S-AFF",
+    "id": 8,
+    "lab": "S-AFF-08",
+    "text": "Place the left bowl on top of the bowl initially on the robot's right to create a compact arrangement."
+   },
+   {
+    "type": "S-AFF",
+    "id": 13,
+    "lab": "S-AFF-13",
+    "text": "Move the left bowl used as a food container on top of the bowl on the right."
+   },
+   {
+    "type": "S-AFF",
+    "id": 20,
+    "lab": "S-AFF-20",
+    "text": "Lift the left bowl used for holding a portion of food, then set it down on top of the round bowl on the right."
+   },
+   {
+    "type": "S-INT",
+    "id": 1,
+    "lab": "S-INT-01",
+    "text": "Put the left dish in the bowl category on top of the bowl that starts on the right."
+   },
+   {
+    "type": "S-INT",
+    "id": 8,
+    "lab": "S-INT-08",
+    "text": "Locate the left bowl-shaped vessel, then put it on top of the right bowl that will form the base of the stack."
+   },
+   {
+    "type": "S-INT",
+    "id": 13,
+    "lab": "S-INT-13",
+    "text": "Identify the left bowl-shaped vessel, then place it on top of the bowl on the robot's right."
+   },
+   {
+    "type": "S-INT",
+    "id": 20,
+    "lab": "S-INT-20",
+    "text": "Finish by placing the left container classified as a bowl on top of the bowl on the right-hand side."
+   }
+  ]
+ }
+}
